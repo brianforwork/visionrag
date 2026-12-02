@@ -1,0 +1,1502 @@
+[
+  {
+    "step": 1,
+    "loss": 0.2492767721414566,
+    "candidate_pages": 16,
+    "learning_rate": 8.000000000000001e-07
+  },
+  {
+    "step": 2,
+    "loss": 0.49261748790740967,
+    "candidate_pages": 16,
+    "learning_rate": 1.6000000000000001e-06
+  },
+  {
+    "step": 3,
+    "loss": 0.6362370252609253,
+    "candidate_pages": 16,
+    "learning_rate": 2.4000000000000003e-06
+  },
+  {
+    "step": 4,
+    "loss": 0.3994169533252716,
+    "candidate_pages": 16,
+    "learning_rate": 3.2000000000000003e-06
+  },
+  {
+    "step": 5,
+    "loss": 0.07240495085716248,
+    "candidate_pages": 16,
+    "learning_rate": 4.000000000000001e-06
+  },
+  {
+    "step": 6,
+    "loss": 0.6381310820579529,
+    "candidate_pages": 16,
+    "learning_rate": 4.800000000000001e-06
+  },
+  {
+    "step": 7,
+    "loss": 0.5347737669944763,
+    "candidate_pages": 16,
+    "learning_rate": 5.600000000000001e-06
+  },
+  {
+    "step": 8,
+    "loss": 0.7695379853248596,
+    "candidate_pages": 16,
+    "learning_rate": 6.4000000000000006e-06
+  },
+  {
+    "step": 9,
+    "loss": 0.5037689208984375,
+    "candidate_pages": 16,
+    "learning_rate": 7.2000000000000005e-06
+  },
+  {
+    "step": 10,
+    "loss": 0.5744185447692871,
+    "candidate_pages": 16,
+    "learning_rate": 8.000000000000001e-06
+  },
+  {
+    "step": 11,
+    "loss": 0.6619046926498413,
+    "candidate_pages": 16,
+    "learning_rate": 8.8e-06
+  },
+  {
+    "step": 12,
+    "loss": 0.8430311679840088,
+    "candidate_pages": 15,
+    "learning_rate": 9.600000000000001e-06
+  },
+  {
+    "step": 13,
+    "loss": 0.009760632179677486,
+    "candidate_pages": 16,
+    "learning_rate": 1.04e-05
+  },
+  {
+    "step": 14,
+    "loss": 0.5132491588592529,
+    "candidate_pages": 16,
+    "learning_rate": 1.1200000000000001e-05
+  },
+  {
+    "step": 15,
+    "loss": 0.9045574069023132,
+    "candidate_pages": 16,
+    "learning_rate": 1.2e-05
+  },
+  {
+    "step": 16,
+    "loss": 0.24002227187156677,
+    "candidate_pages": 16,
+    "learning_rate": 1.2800000000000001e-05
+  },
+  {
+    "step": 17,
+    "loss": 0.7205075025558472,
+    "candidate_pages": 16,
+    "learning_rate": 1.3600000000000002e-05
+  },
+  {
+    "step": 18,
+    "loss": 0.35147956013679504,
+    "candidate_pages": 16,
+    "learning_rate": 1.4400000000000001e-05
+  },
+  {
+    "step": 19,
+    "loss": 0.7067182064056396,
+    "candidate_pages": 16,
+    "learning_rate": 1.5200000000000002e-05
+  },
+  {
+    "step": 20,
+    "loss": 0.5905030369758606,
+    "candidate_pages": 16,
+    "learning_rate": 1.6000000000000003e-05
+  },
+  {
+    "step": 21,
+    "loss": 0.046307072043418884,
+    "candidate_pages": 16,
+    "learning_rate": 1.6800000000000002e-05
+  },
+  {
+    "step": 22,
+    "loss": 0.16118773818016052,
+    "candidate_pages": 16,
+    "learning_rate": 1.76e-05
+  },
+  {
+    "step": 23,
+    "loss": 0.5961134433746338,
+    "candidate_pages": 16,
+    "learning_rate": 1.8400000000000003e-05
+  },
+  {
+    "step": 24,
+    "loss": 0.6859169006347656,
+    "candidate_pages": 16,
+    "learning_rate": 1.9200000000000003e-05
+  },
+  {
+    "step": 25,
+    "loss": 0.28397008776664734,
+    "candidate_pages": 16,
+    "learning_rate": 2e-05
+  },
+  {
+    "step": 26,
+    "loss": 0.42988312244415283,
+    "candidate_pages": 16,
+    "learning_rate": 1.9911111111111112e-05
+  },
+  {
+    "step": 27,
+    "loss": 0.34411051869392395,
+    "candidate_pages": 16,
+    "learning_rate": 1.9822222222222226e-05
+  },
+  {
+    "step": 28,
+    "loss": 0.6548736691474915,
+    "candidate_pages": 15,
+    "learning_rate": 1.9733333333333336e-05
+  },
+  {
+    "step": 29,
+    "loss": 0.18356770277023315,
+    "candidate_pages": 16,
+    "learning_rate": 1.9644444444444447e-05
+  },
+  {
+    "step": 30,
+    "loss": 0.365111768245697,
+    "candidate_pages": 16,
+    "learning_rate": 1.9555555555555557e-05
+  },
+  {
+    "step": 31,
+    "loss": 0.13315773010253906,
+    "candidate_pages": 16,
+    "learning_rate": 1.9466666666666668e-05
+  },
+  {
+    "step": 32,
+    "loss": 0.0070226965472102165,
+    "candidate_pages": 16,
+    "learning_rate": 1.9377777777777778e-05
+  },
+  {
+    "step": 33,
+    "loss": 0.19333183765411377,
+    "candidate_pages": 16,
+    "learning_rate": 1.928888888888889e-05
+  },
+  {
+    "step": 34,
+    "loss": 0.34810832142829895,
+    "candidate_pages": 16,
+    "learning_rate": 1.9200000000000003e-05
+  },
+  {
+    "step": 35,
+    "loss": 0.6564297676086426,
+    "candidate_pages": 16,
+    "learning_rate": 1.9111111111111113e-05
+  },
+  {
+    "step": 36,
+    "loss": 0.9575703740119934,
+    "candidate_pages": 16,
+    "learning_rate": 1.9022222222222223e-05
+  },
+  {
+    "step": 37,
+    "loss": 0.38346341252326965,
+    "candidate_pages": 16,
+    "learning_rate": 1.8933333333333334e-05
+  },
+  {
+    "step": 38,
+    "loss": 0.10566210001707077,
+    "candidate_pages": 16,
+    "learning_rate": 1.8844444444444444e-05
+  },
+  {
+    "step": 39,
+    "loss": 0.13313403725624084,
+    "candidate_pages": 16,
+    "learning_rate": 1.8755555555555558e-05
+  },
+  {
+    "step": 40,
+    "loss": 0.11502863466739655,
+    "candidate_pages": 16,
+    "learning_rate": 1.866666666666667e-05
+  },
+  {
+    "step": 41,
+    "loss": 0.6353476047515869,
+    "candidate_pages": 16,
+    "learning_rate": 1.857777777777778e-05
+  },
+  {
+    "step": 42,
+    "loss": 0.7642678618431091,
+    "candidate_pages": 16,
+    "learning_rate": 1.848888888888889e-05
+  },
+  {
+    "step": 43,
+    "loss": 0.7699631452560425,
+    "candidate_pages": 16,
+    "learning_rate": 1.8400000000000003e-05
+  },
+  {
+    "step": 44,
+    "loss": 0.43122613430023193,
+    "candidate_pages": 15,
+    "learning_rate": 1.8311111111111114e-05
+  },
+  {
+    "step": 45,
+    "loss": 0.2552493214607239,
+    "candidate_pages": 16,
+    "learning_rate": 1.8222222222222224e-05
+  },
+  {
+    "step": 46,
+    "loss": 0.30548685789108276,
+    "candidate_pages": 16,
+    "learning_rate": 1.8133333333333335e-05
+  },
+  {
+    "step": 47,
+    "loss": 0.4079197645187378,
+    "candidate_pages": 16,
+    "learning_rate": 1.8044444444444445e-05
+  },
+  {
+    "step": 48,
+    "loss": 0.6148386001586914,
+    "candidate_pages": 16,
+    "learning_rate": 1.7955555555555556e-05
+  },
+  {
+    "step": 49,
+    "loss": 0.44402632117271423,
+    "candidate_pages": 15,
+    "learning_rate": 1.7866666666666666e-05
+  },
+  {
+    "step": 50,
+    "loss": 0.40252768993377686,
+    "candidate_pages": 16,
+    "learning_rate": 1.7777777777777777e-05
+  },
+  {
+    "step": 51,
+    "loss": 0.5014511346817017,
+    "candidate_pages": 16,
+    "learning_rate": 1.768888888888889e-05
+  },
+  {
+    "step": 52,
+    "loss": 0.13957040011882782,
+    "candidate_pages": 16,
+    "learning_rate": 1.76e-05
+  },
+  {
+    "step": 53,
+    "loss": 0.022218281403183937,
+    "candidate_pages": 16,
+    "learning_rate": 1.751111111111111e-05
+  },
+  {
+    "step": 54,
+    "loss": 0.42950913310050964,
+    "candidate_pages": 16,
+    "learning_rate": 1.7422222222222222e-05
+  },
+  {
+    "step": 55,
+    "loss": 0.04266117140650749,
+    "candidate_pages": 16,
+    "learning_rate": 1.7333333333333336e-05
+  },
+  {
+    "step": 56,
+    "loss": 1.2434645891189575,
+    "candidate_pages": 16,
+    "learning_rate": 1.7244444444444446e-05
+  },
+  {
+    "step": 57,
+    "loss": 0.020578619092702866,
+    "candidate_pages": 16,
+    "learning_rate": 1.7155555555555557e-05
+  },
+  {
+    "step": 58,
+    "loss": 1.2174363136291504,
+    "candidate_pages": 16,
+    "learning_rate": 1.706666666666667e-05
+  },
+  {
+    "step": 59,
+    "loss": 0.1290837526321411,
+    "candidate_pages": 16,
+    "learning_rate": 1.697777777777778e-05
+  },
+  {
+    "step": 60,
+    "loss": 0.15053622424602509,
+    "candidate_pages": 15,
+    "learning_rate": 1.688888888888889e-05
+  },
+  {
+    "step": 61,
+    "loss": 0.04555129259824753,
+    "candidate_pages": 16,
+    "learning_rate": 1.6800000000000002e-05
+  },
+  {
+    "step": 62,
+    "loss": 0.43080490827560425,
+    "candidate_pages": 16,
+    "learning_rate": 1.6711111111111112e-05
+  },
+  {
+    "step": 63,
+    "loss": 0.07922999560832977,
+    "candidate_pages": 16,
+    "learning_rate": 1.6622222222222223e-05
+  },
+  {
+    "step": 64,
+    "loss": 0.5355727672576904,
+    "candidate_pages": 16,
+    "learning_rate": 1.6533333333333333e-05
+  },
+  {
+    "step": 65,
+    "loss": 1.0475077629089355,
+    "candidate_pages": 16,
+    "learning_rate": 1.6444444444444444e-05
+  },
+  {
+    "step": 66,
+    "loss": 0.04556405544281006,
+    "candidate_pages": 16,
+    "learning_rate": 1.6355555555555557e-05
+  },
+  {
+    "step": 67,
+    "loss": 0.2944192588329315,
+    "candidate_pages": 16,
+    "learning_rate": 1.6266666666666668e-05
+  },
+  {
+    "step": 68,
+    "loss": 1.450392723083496,
+    "candidate_pages": 16,
+    "learning_rate": 1.617777777777778e-05
+  },
+  {
+    "step": 69,
+    "loss": 0.8381949663162231,
+    "candidate_pages": 16,
+    "learning_rate": 1.608888888888889e-05
+  },
+  {
+    "step": 70,
+    "loss": 0.3465082347393036,
+    "candidate_pages": 16,
+    "learning_rate": 1.6000000000000003e-05
+  },
+  {
+    "step": 71,
+    "loss": 0.6441975235939026,
+    "candidate_pages": 16,
+    "learning_rate": 1.5911111111111113e-05
+  },
+  {
+    "step": 72,
+    "loss": 0.17237411439418793,
+    "candidate_pages": 16,
+    "learning_rate": 1.5822222222222224e-05
+  },
+  {
+    "step": 73,
+    "loss": 0.3579923212528229,
+    "candidate_pages": 16,
+    "learning_rate": 1.5733333333333334e-05
+  },
+  {
+    "step": 74,
+    "loss": 0.0291911568492651,
+    "candidate_pages": 16,
+    "learning_rate": 1.5644444444444448e-05
+  },
+  {
+    "step": 75,
+    "loss": 0.04231948032975197,
+    "candidate_pages": 16,
+    "learning_rate": 1.555555555555556e-05
+  },
+  {
+    "step": 76,
+    "loss": 0.09956296533346176,
+    "candidate_pages": 16,
+    "learning_rate": 1.546666666666667e-05
+  },
+  {
+    "step": 77,
+    "loss": 0.2627836763858795,
+    "candidate_pages": 16,
+    "learning_rate": 1.537777777777778e-05
+  },
+  {
+    "step": 78,
+    "loss": 0.09473569691181183,
+    "candidate_pages": 16,
+    "learning_rate": 1.528888888888889e-05
+  },
+  {
+    "step": 79,
+    "loss": 0.2383916676044464,
+    "candidate_pages": 16,
+    "learning_rate": 1.5200000000000002e-05
+  },
+  {
+    "step": 80,
+    "loss": 0.2197130024433136,
+    "candidate_pages": 16,
+    "learning_rate": 1.5111111111111112e-05
+  },
+  {
+    "step": 81,
+    "loss": 1.1728672981262207,
+    "candidate_pages": 16,
+    "learning_rate": 1.5022222222222223e-05
+  },
+  {
+    "step": 82,
+    "loss": 0.18564459681510925,
+    "candidate_pages": 16,
+    "learning_rate": 1.4933333333333335e-05
+  },
+  {
+    "step": 83,
+    "loss": 0.03178773820400238,
+    "candidate_pages": 16,
+    "learning_rate": 1.4844444444444445e-05
+  },
+  {
+    "step": 84,
+    "loss": 0.3577914535999298,
+    "candidate_pages": 16,
+    "learning_rate": 1.4755555555555556e-05
+  },
+  {
+    "step": 85,
+    "loss": 0.2299816608428955,
+    "candidate_pages": 16,
+    "learning_rate": 1.4666666666666666e-05
+  },
+  {
+    "step": 86,
+    "loss": 0.08240349590778351,
+    "candidate_pages": 16,
+    "learning_rate": 1.457777777777778e-05
+  },
+  {
+    "step": 87,
+    "loss": 0.5246222615242004,
+    "candidate_pages": 16,
+    "learning_rate": 1.448888888888889e-05
+  },
+  {
+    "step": 88,
+    "loss": 0.5799648761749268,
+    "candidate_pages": 16,
+    "learning_rate": 1.4400000000000001e-05
+  },
+  {
+    "step": 89,
+    "loss": 0.5260379314422607,
+    "candidate_pages": 16,
+    "learning_rate": 1.4311111111111111e-05
+  },
+  {
+    "step": 90,
+    "loss": 0.21924251317977905,
+    "candidate_pages": 16,
+    "learning_rate": 1.4222222222222224e-05
+  },
+  {
+    "step": 91,
+    "loss": 0.06405366957187653,
+    "candidate_pages": 16,
+    "learning_rate": 1.4133333333333334e-05
+  },
+  {
+    "step": 92,
+    "loss": 0.27946019172668457,
+    "candidate_pages": 16,
+    "learning_rate": 1.4044444444444445e-05
+  },
+  {
+    "step": 93,
+    "loss": 0.006000446155667305,
+    "candidate_pages": 16,
+    "learning_rate": 1.3955555555555558e-05
+  },
+  {
+    "step": 94,
+    "loss": 0.27040767669677734,
+    "candidate_pages": 16,
+    "learning_rate": 1.3866666666666669e-05
+  },
+  {
+    "step": 95,
+    "loss": 0.028927236795425415,
+    "candidate_pages": 16,
+    "learning_rate": 1.377777777777778e-05
+  },
+  {
+    "step": 96,
+    "loss": 0.4878893494606018,
+    "candidate_pages": 16,
+    "learning_rate": 1.368888888888889e-05
+  },
+  {
+    "step": 97,
+    "loss": 0.40738266706466675,
+    "candidate_pages": 16,
+    "learning_rate": 1.3600000000000002e-05
+  },
+  {
+    "step": 98,
+    "loss": 0.26253339648246765,
+    "candidate_pages": 16,
+    "learning_rate": 1.3511111111111112e-05
+  },
+  {
+    "step": 99,
+    "loss": 0.7774728536605835,
+    "candidate_pages": 16,
+    "learning_rate": 1.3422222222222223e-05
+  },
+  {
+    "step": 100,
+    "loss": 0.06883004307746887,
+    "candidate_pages": 15,
+    "learning_rate": 1.3333333333333333e-05
+  },
+  {
+    "step": 101,
+    "loss": 0.057887595146894455,
+    "candidate_pages": 16,
+    "learning_rate": 1.3244444444444447e-05
+  },
+  {
+    "step": 102,
+    "loss": 0.3203166425228119,
+    "candidate_pages": 16,
+    "learning_rate": 1.3155555555555558e-05
+  },
+  {
+    "step": 103,
+    "loss": 0.25679588317871094,
+    "candidate_pages": 16,
+    "learning_rate": 1.3066666666666668e-05
+  },
+  {
+    "step": 104,
+    "loss": 0.27933406829833984,
+    "candidate_pages": 16,
+    "learning_rate": 1.2977777777777779e-05
+  },
+  {
+    "step": 105,
+    "loss": 0.2483154535293579,
+    "candidate_pages": 16,
+    "learning_rate": 1.288888888888889e-05
+  },
+  {
+    "step": 106,
+    "loss": 0.45118841528892517,
+    "candidate_pages": 16,
+    "learning_rate": 1.2800000000000001e-05
+  },
+  {
+    "step": 107,
+    "loss": 0.2467966377735138,
+    "candidate_pages": 16,
+    "learning_rate": 1.2711111111111112e-05
+  },
+  {
+    "step": 108,
+    "loss": 0.33271917700767517,
+    "candidate_pages": 16,
+    "learning_rate": 1.2622222222222222e-05
+  },
+  {
+    "step": 109,
+    "loss": 0.15054351091384888,
+    "candidate_pages": 16,
+    "learning_rate": 1.2533333333333336e-05
+  },
+  {
+    "step": 110,
+    "loss": 1.431997537612915,
+    "candidate_pages": 16,
+    "learning_rate": 1.2444444444444446e-05
+  },
+  {
+    "step": 111,
+    "loss": 0.24996449053287506,
+    "candidate_pages": 16,
+    "learning_rate": 1.2355555555555557e-05
+  },
+  {
+    "step": 112,
+    "loss": 0.5127549767494202,
+    "candidate_pages": 16,
+    "learning_rate": 1.2266666666666667e-05
+  },
+  {
+    "step": 113,
+    "loss": 0.0322999469935894,
+    "candidate_pages": 16,
+    "learning_rate": 1.217777777777778e-05
+  },
+  {
+    "step": 114,
+    "loss": 0.23907805979251862,
+    "candidate_pages": 16,
+    "learning_rate": 1.208888888888889e-05
+  },
+  {
+    "step": 115,
+    "loss": 0.6163689494132996,
+    "candidate_pages": 16,
+    "learning_rate": 1.2e-05
+  },
+  {
+    "step": 116,
+    "loss": 0.8130876421928406,
+    "candidate_pages": 16,
+    "learning_rate": 1.191111111111111e-05
+  },
+  {
+    "step": 117,
+    "loss": 0.006510745268315077,
+    "candidate_pages": 16,
+    "learning_rate": 1.1822222222222225e-05
+  },
+  {
+    "step": 118,
+    "loss": 0.8156017661094666,
+    "candidate_pages": 16,
+    "learning_rate": 1.1733333333333335e-05
+  },
+  {
+    "step": 119,
+    "loss": 0.19833359122276306,
+    "candidate_pages": 16,
+    "learning_rate": 1.1644444444444446e-05
+  },
+  {
+    "step": 120,
+    "loss": 0.7044522762298584,
+    "candidate_pages": 16,
+    "learning_rate": 1.1555555555555556e-05
+  },
+  {
+    "step": 121,
+    "loss": 0.7542732954025269,
+    "candidate_pages": 16,
+    "learning_rate": 1.1466666666666668e-05
+  },
+  {
+    "step": 122,
+    "loss": 0.5192591547966003,
+    "candidate_pages": 16,
+    "learning_rate": 1.1377777777777779e-05
+  },
+  {
+    "step": 123,
+    "loss": 0.22130087018013,
+    "candidate_pages": 16,
+    "learning_rate": 1.1288888888888889e-05
+  },
+  {
+    "step": 124,
+    "loss": 0.1449468731880188,
+    "candidate_pages": 16,
+    "learning_rate": 1.1200000000000001e-05
+  },
+  {
+    "step": 125,
+    "loss": 0.2727181017398834,
+    "candidate_pages": 16,
+    "learning_rate": 1.1111111111111113e-05
+  },
+  {
+    "step": 126,
+    "loss": 1.0860809087753296,
+    "candidate_pages": 16,
+    "learning_rate": 1.1022222222222224e-05
+  },
+  {
+    "step": 127,
+    "loss": 0.25253596901893616,
+    "candidate_pages": 15,
+    "learning_rate": 1.0933333333333334e-05
+  },
+  {
+    "step": 128,
+    "loss": 0.049503546208143234,
+    "candidate_pages": 16,
+    "learning_rate": 1.0844444444444446e-05
+  },
+  {
+    "step": 129,
+    "loss": 0.04011784493923187,
+    "candidate_pages": 16,
+    "learning_rate": 1.0755555555555557e-05
+  },
+  {
+    "step": 130,
+    "loss": 0.7668855786323547,
+    "candidate_pages": 16,
+    "learning_rate": 1.0666666666666667e-05
+  },
+  {
+    "step": 131,
+    "loss": 0.31440603733062744,
+    "candidate_pages": 16,
+    "learning_rate": 1.0577777777777778e-05
+  },
+  {
+    "step": 132,
+    "loss": 0.7845169305801392,
+    "candidate_pages": 16,
+    "learning_rate": 1.048888888888889e-05
+  },
+  {
+    "step": 133,
+    "loss": 0.8467231392860413,
+    "candidate_pages": 16,
+    "learning_rate": 1.04e-05
+  },
+  {
+    "step": 134,
+    "loss": 0.6926677227020264,
+    "candidate_pages": 16,
+    "learning_rate": 1.0311111111111113e-05
+  },
+  {
+    "step": 135,
+    "loss": 0.06178467720746994,
+    "candidate_pages": 16,
+    "learning_rate": 1.0222222222222223e-05
+  },
+  {
+    "step": 136,
+    "loss": 0.42336809635162354,
+    "candidate_pages": 16,
+    "learning_rate": 1.0133333333333335e-05
+  },
+  {
+    "step": 137,
+    "loss": 0.4159402549266815,
+    "candidate_pages": 16,
+    "learning_rate": 1.0044444444444446e-05
+  },
+  {
+    "step": 138,
+    "loss": 0.1001042053103447,
+    "candidate_pages": 16,
+    "learning_rate": 9.955555555555556e-06
+  },
+  {
+    "step": 139,
+    "loss": 0.04941978678107262,
+    "candidate_pages": 16,
+    "learning_rate": 9.866666666666668e-06
+  },
+  {
+    "step": 140,
+    "loss": 0.43749743700027466,
+    "candidate_pages": 16,
+    "learning_rate": 9.777777777777779e-06
+  },
+  {
+    "step": 141,
+    "loss": 0.1969369500875473,
+    "candidate_pages": 16,
+    "learning_rate": 9.688888888888889e-06
+  },
+  {
+    "step": 142,
+    "loss": 0.14261412620544434,
+    "candidate_pages": 16,
+    "learning_rate": 9.600000000000001e-06
+  },
+  {
+    "step": 143,
+    "loss": 0.4650498926639557,
+    "candidate_pages": 16,
+    "learning_rate": 9.511111111111112e-06
+  },
+  {
+    "step": 144,
+    "loss": 0.4836389422416687,
+    "candidate_pages": 16,
+    "learning_rate": 9.422222222222222e-06
+  },
+  {
+    "step": 145,
+    "loss": 0.36580389738082886,
+    "candidate_pages": 16,
+    "learning_rate": 9.333333333333334e-06
+  },
+  {
+    "step": 146,
+    "loss": 0.09650802612304688,
+    "candidate_pages": 16,
+    "learning_rate": 9.244444444444445e-06
+  },
+  {
+    "step": 147,
+    "loss": 0.6783633828163147,
+    "candidate_pages": 16,
+    "learning_rate": 9.155555555555557e-06
+  },
+  {
+    "step": 148,
+    "loss": 0.578509509563446,
+    "candidate_pages": 16,
+    "learning_rate": 9.066666666666667e-06
+  },
+  {
+    "step": 149,
+    "loss": 0.2291492372751236,
+    "candidate_pages": 16,
+    "learning_rate": 8.977777777777778e-06
+  },
+  {
+    "step": 150,
+    "loss": 0.6508752703666687,
+    "candidate_pages": 16,
+    "learning_rate": 8.888888888888888e-06
+  },
+  {
+    "step": 151,
+    "loss": 0.8491718173027039,
+    "candidate_pages": 16,
+    "learning_rate": 8.8e-06
+  },
+  {
+    "step": 152,
+    "loss": 0.19697967171669006,
+    "candidate_pages": 16,
+    "learning_rate": 8.711111111111111e-06
+  },
+  {
+    "step": 153,
+    "loss": 0.7124269008636475,
+    "candidate_pages": 16,
+    "learning_rate": 8.622222222222223e-06
+  },
+  {
+    "step": 154,
+    "loss": 0.012653560377657413,
+    "candidate_pages": 16,
+    "learning_rate": 8.533333333333335e-06
+  },
+  {
+    "step": 155,
+    "loss": 0.014975651167333126,
+    "candidate_pages": 16,
+    "learning_rate": 8.444444444444446e-06
+  },
+  {
+    "step": 156,
+    "loss": 0.5290407538414001,
+    "candidate_pages": 16,
+    "learning_rate": 8.355555555555556e-06
+  },
+  {
+    "step": 157,
+    "loss": 0.2859598696231842,
+    "candidate_pages": 16,
+    "learning_rate": 8.266666666666667e-06
+  },
+  {
+    "step": 158,
+    "loss": 0.4295307397842407,
+    "candidate_pages": 16,
+    "learning_rate": 8.177777777777779e-06
+  },
+  {
+    "step": 159,
+    "loss": 0.2665102183818817,
+    "candidate_pages": 16,
+    "learning_rate": 8.08888888888889e-06
+  },
+  {
+    "step": 160,
+    "loss": 0.11494183540344238,
+    "candidate_pages": 16,
+    "learning_rate": 8.000000000000001e-06
+  },
+  {
+    "step": 161,
+    "loss": 0.2145814150571823,
+    "candidate_pages": 16,
+    "learning_rate": 7.911111111111112e-06
+  },
+  {
+    "step": 162,
+    "loss": 0.3779183030128479,
+    "candidate_pages": 16,
+    "learning_rate": 7.822222222222224e-06
+  },
+  {
+    "step": 163,
+    "loss": 0.5152251720428467,
+    "candidate_pages": 16,
+    "learning_rate": 7.733333333333334e-06
+  },
+  {
+    "step": 164,
+    "loss": 0.4195578694343567,
+    "candidate_pages": 16,
+    "learning_rate": 7.644444444444445e-06
+  },
+  {
+    "step": 165,
+    "loss": 0.014457845129072666,
+    "candidate_pages": 16,
+    "learning_rate": 7.555555555555556e-06
+  },
+  {
+    "step": 166,
+    "loss": 0.03052392229437828,
+    "candidate_pages": 16,
+    "learning_rate": 7.4666666666666675e-06
+  },
+  {
+    "step": 167,
+    "loss": 0.014286115765571594,
+    "candidate_pages": 16,
+    "learning_rate": 7.377777777777778e-06
+  },
+  {
+    "step": 168,
+    "loss": 0.1435832977294922,
+    "candidate_pages": 16,
+    "learning_rate": 7.28888888888889e-06
+  },
+  {
+    "step": 169,
+    "loss": 0.08073382824659348,
+    "candidate_pages": 16,
+    "learning_rate": 7.2000000000000005e-06
+  },
+  {
+    "step": 170,
+    "loss": 0.04285626485943794,
+    "candidate_pages": 16,
+    "learning_rate": 7.111111111111112e-06
+  },
+  {
+    "step": 171,
+    "loss": 0.18846072256565094,
+    "candidate_pages": 16,
+    "learning_rate": 7.022222222222222e-06
+  },
+  {
+    "step": 172,
+    "loss": 0.012231582775712013,
+    "candidate_pages": 16,
+    "learning_rate": 6.9333333333333344e-06
+  },
+  {
+    "step": 173,
+    "loss": 0.382249116897583,
+    "candidate_pages": 16,
+    "learning_rate": 6.844444444444445e-06
+  },
+  {
+    "step": 174,
+    "loss": 0.09962595999240875,
+    "candidate_pages": 16,
+    "learning_rate": 6.755555555555556e-06
+  },
+  {
+    "step": 175,
+    "loss": 0.5156196355819702,
+    "candidate_pages": 16,
+    "learning_rate": 6.666666666666667e-06
+  },
+  {
+    "step": 176,
+    "loss": 0.27937138080596924,
+    "candidate_pages": 16,
+    "learning_rate": 6.577777777777779e-06
+  },
+  {
+    "step": 177,
+    "loss": 0.04861697927117348,
+    "candidate_pages": 16,
+    "learning_rate": 6.488888888888889e-06
+  },
+  {
+    "step": 178,
+    "loss": 0.3553526699542999,
+    "candidate_pages": 16,
+    "learning_rate": 6.4000000000000006e-06
+  },
+  {
+    "step": 179,
+    "loss": 0.5806130766868591,
+    "candidate_pages": 16,
+    "learning_rate": 6.311111111111111e-06
+  },
+  {
+    "step": 180,
+    "loss": 0.7517367005348206,
+    "candidate_pages": 16,
+    "learning_rate": 6.222222222222223e-06
+  },
+  {
+    "step": 181,
+    "loss": 0.057821255177259445,
+    "candidate_pages": 16,
+    "learning_rate": 6.133333333333334e-06
+  },
+  {
+    "step": 182,
+    "loss": 0.37731873989105225,
+    "candidate_pages": 16,
+    "learning_rate": 6.044444444444445e-06
+  },
+  {
+    "step": 183,
+    "loss": 0.9381866455078125,
+    "candidate_pages": 16,
+    "learning_rate": 5.955555555555555e-06
+  },
+  {
+    "step": 184,
+    "loss": 0.4518596827983856,
+    "candidate_pages": 16,
+    "learning_rate": 5.8666666666666675e-06
+  },
+  {
+    "step": 185,
+    "loss": 0.3443067967891693,
+    "candidate_pages": 16,
+    "learning_rate": 5.777777777777778e-06
+  },
+  {
+    "step": 186,
+    "loss": 0.06390244513750076,
+    "candidate_pages": 15,
+    "learning_rate": 5.688888888888889e-06
+  },
+  {
+    "step": 187,
+    "loss": 0.5472729802131653,
+    "candidate_pages": 16,
+    "learning_rate": 5.600000000000001e-06
+  },
+  {
+    "step": 188,
+    "loss": 0.6202608942985535,
+    "candidate_pages": 16,
+    "learning_rate": 5.511111111111112e-06
+  },
+  {
+    "step": 189,
+    "loss": 0.502736508846283,
+    "candidate_pages": 16,
+    "learning_rate": 5.422222222222223e-06
+  },
+  {
+    "step": 190,
+    "loss": 0.3944876790046692,
+    "candidate_pages": 16,
+    "learning_rate": 5.333333333333334e-06
+  },
+  {
+    "step": 191,
+    "loss": 0.37219634652137756,
+    "candidate_pages": 16,
+    "learning_rate": 5.244444444444445e-06
+  },
+  {
+    "step": 192,
+    "loss": 0.027713358402252197,
+    "candidate_pages": 16,
+    "learning_rate": 5.155555555555556e-06
+  },
+  {
+    "step": 193,
+    "loss": 0.3869057595729828,
+    "candidate_pages": 16,
+    "learning_rate": 5.0666666666666676e-06
+  },
+  {
+    "step": 194,
+    "loss": 0.07310235500335693,
+    "candidate_pages": 16,
+    "learning_rate": 4.977777777777778e-06
+  },
+  {
+    "step": 195,
+    "loss": 0.5822728872299194,
+    "candidate_pages": 16,
+    "learning_rate": 4.888888888888889e-06
+  },
+  {
+    "step": 196,
+    "loss": 0.6125625371932983,
+    "candidate_pages": 16,
+    "learning_rate": 4.800000000000001e-06
+  },
+  {
+    "step": 197,
+    "loss": 0.48509880900382996,
+    "candidate_pages": 16,
+    "learning_rate": 4.711111111111111e-06
+  },
+  {
+    "step": 198,
+    "loss": 0.8671864867210388,
+    "candidate_pages": 16,
+    "learning_rate": 4.622222222222222e-06
+  },
+  {
+    "step": 199,
+    "loss": 0.17104662954807281,
+    "candidate_pages": 16,
+    "learning_rate": 4.533333333333334e-06
+  },
+  {
+    "step": 200,
+    "loss": 0.5109735131263733,
+    "candidate_pages": 16,
+    "learning_rate": 4.444444444444444e-06
+  },
+  {
+    "step": 201,
+    "loss": 0.43317705392837524,
+    "candidate_pages": 16,
+    "learning_rate": 4.3555555555555555e-06
+  },
+  {
+    "step": 202,
+    "loss": 0.04760781675577164,
+    "candidate_pages": 16,
+    "learning_rate": 4.266666666666668e-06
+  },
+  {
+    "step": 203,
+    "loss": 0.010025762021541595,
+    "candidate_pages": 16,
+    "learning_rate": 4.177777777777778e-06
+  },
+  {
+    "step": 204,
+    "loss": 0.03789840266108513,
+    "candidate_pages": 16,
+    "learning_rate": 4.088888888888889e-06
+  },
+  {
+    "step": 205,
+    "loss": 0.007380187977105379,
+    "candidate_pages": 16,
+    "learning_rate": 4.000000000000001e-06
+  },
+  {
+    "step": 206,
+    "loss": 0.6295173764228821,
+    "candidate_pages": 16,
+    "learning_rate": 3.911111111111112e-06
+  },
+  {
+    "step": 207,
+    "loss": 0.29405567049980164,
+    "candidate_pages": 16,
+    "learning_rate": 3.8222222222222224e-06
+  },
+  {
+    "step": 208,
+    "loss": 0.19421496987342834,
+    "candidate_pages": 16,
+    "learning_rate": 3.7333333333333337e-06
+  },
+  {
+    "step": 209,
+    "loss": 0.7692764401435852,
+    "candidate_pages": 16,
+    "learning_rate": 3.644444444444445e-06
+  },
+  {
+    "step": 210,
+    "loss": 1.465478777885437,
+    "candidate_pages": 16,
+    "learning_rate": 3.555555555555556e-06
+  },
+  {
+    "step": 211,
+    "loss": 0.05159781873226166,
+    "candidate_pages": 16,
+    "learning_rate": 3.4666666666666672e-06
+  },
+  {
+    "step": 212,
+    "loss": 0.21712279319763184,
+    "candidate_pages": 16,
+    "learning_rate": 3.377777777777778e-06
+  },
+  {
+    "step": 213,
+    "loss": 0.5519742965698242,
+    "candidate_pages": 16,
+    "learning_rate": 3.2888888888888894e-06
+  },
+  {
+    "step": 214,
+    "loss": 0.026831861585378647,
+    "candidate_pages": 16,
+    "learning_rate": 3.2000000000000003e-06
+  },
+  {
+    "step": 215,
+    "loss": 0.2184496521949768,
+    "candidate_pages": 16,
+    "learning_rate": 3.1111111111111116e-06
+  },
+  {
+    "step": 216,
+    "loss": 0.4401826858520508,
+    "candidate_pages": 16,
+    "learning_rate": 3.0222222222222225e-06
+  },
+  {
+    "step": 217,
+    "loss": 0.3887520730495453,
+    "candidate_pages": 16,
+    "learning_rate": 2.9333333333333338e-06
+  },
+  {
+    "step": 218,
+    "loss": 0.22326724231243134,
+    "candidate_pages": 16,
+    "learning_rate": 2.8444444444444446e-06
+  },
+  {
+    "step": 219,
+    "loss": 0.4463305175304413,
+    "candidate_pages": 16,
+    "learning_rate": 2.755555555555556e-06
+  },
+  {
+    "step": 220,
+    "loss": 0.17550991475582123,
+    "candidate_pages": 16,
+    "learning_rate": 2.666666666666667e-06
+  },
+  {
+    "step": 221,
+    "loss": 1.6546051502227783,
+    "candidate_pages": 16,
+    "learning_rate": 2.577777777777778e-06
+  },
+  {
+    "step": 222,
+    "loss": 0.15361447632312775,
+    "candidate_pages": 16,
+    "learning_rate": 2.488888888888889e-06
+  },
+  {
+    "step": 223,
+    "loss": 0.2588726878166199,
+    "candidate_pages": 16,
+    "learning_rate": 2.4000000000000003e-06
+  },
+  {
+    "step": 224,
+    "loss": 0.4329953193664551,
+    "candidate_pages": 16,
+    "learning_rate": 2.311111111111111e-06
+  },
+  {
+    "step": 225,
+    "loss": 0.42301487922668457,
+    "candidate_pages": 16,
+    "learning_rate": 2.222222222222222e-06
+  },
+  {
+    "step": 226,
+    "loss": 1.0926178693771362,
+    "candidate_pages": 16,
+    "learning_rate": 2.133333333333334e-06
+  },
+  {
+    "step": 227,
+    "loss": 0.08283306658267975,
+    "candidate_pages": 16,
+    "learning_rate": 2.0444444444444447e-06
+  },
+  {
+    "step": 228,
+    "loss": 0.44095027446746826,
+    "candidate_pages": 16,
+    "learning_rate": 1.955555555555556e-06
+  },
+  {
+    "step": 229,
+    "loss": 0.9264083504676819,
+    "candidate_pages": 16,
+    "learning_rate": 1.8666666666666669e-06
+  },
+  {
+    "step": 230,
+    "loss": 0.054431572556495667,
+    "candidate_pages": 16,
+    "learning_rate": 1.777777777777778e-06
+  },
+  {
+    "step": 231,
+    "loss": 1.303745985031128,
+    "candidate_pages": 16,
+    "learning_rate": 1.688888888888889e-06
+  },
+  {
+    "step": 232,
+    "loss": 0.17916816473007202,
+    "candidate_pages": 15,
+    "learning_rate": 1.6000000000000001e-06
+  },
+  {
+    "step": 233,
+    "loss": 0.2129329890012741,
+    "candidate_pages": 16,
+    "learning_rate": 1.5111111111111112e-06
+  },
+  {
+    "step": 234,
+    "loss": 0.0465945340692997,
+    "candidate_pages": 16,
+    "learning_rate": 1.4222222222222223e-06
+  },
+  {
+    "step": 235,
+    "loss": 0.19629809260368347,
+    "candidate_pages": 16,
+    "learning_rate": 1.3333333333333334e-06
+  },
+  {
+    "step": 236,
+    "loss": 0.4031098484992981,
+    "candidate_pages": 16,
+    "learning_rate": 1.2444444444444445e-06
+  },
+  {
+    "step": 237,
+    "loss": 0.45560598373413086,
+    "candidate_pages": 16,
+    "learning_rate": 1.1555555555555556e-06
+  },
+  {
+    "step": 238,
+    "loss": 0.7232606410980225,
+    "candidate_pages": 16,
+    "learning_rate": 1.066666666666667e-06
+  },
+  {
+    "step": 239,
+    "loss": 0.1460462510585785,
+    "candidate_pages": 16,
+    "learning_rate": 9.77777777777778e-07
+  },
+  {
+    "step": 240,
+    "loss": 0.740273118019104,
+    "candidate_pages": 16,
+    "learning_rate": 8.88888888888889e-07
+  },
+  {
+    "step": 241,
+    "loss": 0.1582297384738922,
+    "candidate_pages": 16,
+    "learning_rate": 8.000000000000001e-07
+  },
+  {
+    "step": 242,
+    "loss": 0.3072824478149414,
+    "candidate_pages": 16,
+    "learning_rate": 7.111111111111112e-07
+  },
+  {
+    "step": 243,
+    "loss": 0.31623876094818115,
+    "candidate_pages": 16,
+    "learning_rate": 6.222222222222223e-07
+  },
+  {
+    "step": 244,
+    "loss": 0.37171441316604614,
+    "candidate_pages": 16,
+    "learning_rate": 5.333333333333335e-07
+  },
+  {
+    "step": 245,
+    "loss": 0.1612677127122879,
+    "candidate_pages": 16,
+    "learning_rate": 4.444444444444445e-07
+  },
+  {
+    "step": 246,
+    "loss": 0.12248501926660538,
+    "candidate_pages": 16,
+    "learning_rate": 3.555555555555556e-07
+  },
+  {
+    "step": 247,
+    "loss": 0.07632634043693542,
+    "candidate_pages": 16,
+    "learning_rate": 2.666666666666667e-07
+  },
+  {
+    "step": 248,
+    "loss": 0.10101363807916641,
+    "candidate_pages": 16,
+    "learning_rate": 1.777777777777778e-07
+  },
+  {
+    "step": 249,
+    "loss": 0.10221841931343079,
+    "candidate_pages": 16,
+    "learning_rate": 8.88888888888889e-08
+  },
+  {
+    "step": 250,
+    "loss": 0.24487023055553436,
+    "candidate_pages": 16,
+    "learning_rate": 0.0
+  }
+]

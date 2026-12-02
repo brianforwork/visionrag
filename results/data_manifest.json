@@ -1,0 +1,62 @@
+{
+  "purpose": "research",
+  "source": "ViDoRe synthetic energy pages",
+  "license": "Synthetic subset released without usage restrictions per publisher card; test card MIT",
+  "license_url": "https://huggingface.co/datasets/vidore/colpali_train_set#license",
+  "train_repo": "vidore/colpali_train_set",
+  "train_revision": "e13d3594064836f7fd69fad7e3d2b51065b335c7",
+  "test_repo": "vidore/syntheticDocQA_energy_test",
+  "test_revision": "a2f2f358463b03b84506849460ab5094a358526c",
+  "seed": 42,
+  "requested_query_caps": {
+    "train": 2000,
+    "validation": 300,
+    "test": 500
+  },
+  "scan_limits": {
+    "train": 12000,
+    "test": 1000
+  },
+  "empty_page_query_rows": 34,
+  "ocr_backend": "tesseract",
+  "ocr_workers": 32,
+  "ocr_cache_stats": {
+    "cache_hits": 349,
+    "ocr_pages": 4503
+  },
+  "preparation_seconds": 2553.5074124690145,
+  "unusable_query_rows": {
+    "test": 894,
+    "development": 0
+  },
+  "unusable_query_policy": "Skip missing, null, non-string or blank queries; retain usable pages as distractors",
+  "pool_policy": "All imported usable pages per split, including unqueried distractors",
+  "deduplication": "Document ID, exact normalized OCR text, exact decoded image hash; no near-duplicate guarantee",
+  "provenance": {
+    "utc": "2026-12-02T21:13:00.746959+00:00",
+    "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+    "platform": "Linux-4.18.0-477.27.1.el8_8.x86_64-x86_64-with-glibc2.28",
+    "commit": null,
+    "source_sha256": "0037a822e9d8c98a8f7184812222d5a87bc0a4736ed2837231c489e7057bc020",
+    "slurm_job_id": "653680"
+  },
+  "schema_version": 1,
+  "counts": {
+    "train": {
+      "pages": 3426,
+      "queries": 2000,
+      "documents": 553
+    },
+    "validation": {
+      "pages": 428,
+      "queries": 300,
+      "documents": 83
+    },
+    "test": {
+      "pages": 971,
+      "queries": 100,
+      "documents": 87
+    }
+  },
+  "content_sha256": "d63a1251ff4cbf33f0a2694430d3cf9041b4ff376a67ec8900e2dd17305f6a01"
+}

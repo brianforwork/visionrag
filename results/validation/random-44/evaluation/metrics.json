@@ -1,0 +1,60 @@
+{
+  "metrics": {
+    "recall_at_5": 0.82,
+    "hit_at_5": 0.82,
+    "mrr_at_10": 0.7255171957671958
+  },
+  "split": "validation",
+  "queries": 300,
+  "pool_pages": 428,
+  "data_sha256": "d63a1251ff4cbf33f0a2694430d3cf9041b4ff376a67ec8900e2dd17305f6a01",
+  "purpose": "research",
+  "pool_sha256": "c93eaf1babb9a7b84851e43ae0c0e8bc7d5cc1346d689e1fdc24baab0449e82c",
+  "query_sha256": "64f2f899ff5a846bdf32ef38bfedff96eab6b36e9122dfea4d4d9b8b18cc4c11",
+  "model_sha256": "62055bfdcee5a29701ba854406b97018da857357c025a19633bdddf8eab2b160",
+  "checkpoint": "runs/full-validation/random-44/model",
+  "config": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "batch_size": 8,
+    "steps": 250,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 25,
+    "temperature": 0.05,
+    "checkpoint_every": 50,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "encode_batch_size": 64,
+    "bootstrap_samples": 5000,
+    "torch_threads": 4
+  },
+  "latency": {
+    "median_ms": 7.624462945386767,
+    "p95_ms": 7.796544302254915,
+    "definition": "Warmed batch-1 query tokenization/encoding + exact CPU cosine search and ranking"
+  },
+  "index_seconds": 1.1326223299838603,
+  "embedding_cache_hit": false,
+  "device": "cuda:0",
+  "provenance": {
+    "utc": "2026-12-02T21:27:08.726596+00:00",
+    "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+    "platform": "Linux-4.18.0-477.27.1.el8_8.x86_64-x86_64-with-glibc2.28",
+    "commit": null,
+    "source_sha256": "0037a822e9d8c98a8f7184812222d5a87bc0a4736ed2837231c489e7057bc020",
+    "slurm_job_id": "653964"
+  },
+  "slices": {
+    "unknown": {
+      "n": 300,
+      "recall_at_5": 0.82,
+      "hit_at_5": 0.82,
+      "mrr_at_10": 0.7255171957671958
+    }
+  }
+}

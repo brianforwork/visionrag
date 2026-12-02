@@ -1,0 +1,25 @@
+{
+  "trained_suite": "${PROJECT_ROOT}/runs/full-validation",
+  "data_sha256": "d63a1251ff4cbf33f0a2694430d3cf9041b4ff376a67ec8900e2dd17305f6a01",
+  "config": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "batch_size": 8,
+    "steps": 250,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 25,
+    "temperature": 0.05,
+    "checkpoint_every": 50,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "encode_batch_size": 64,
+    "bootstrap_samples": 5000,
+    "torch_threads": 4
+  },
+  "device": "cuda"
+}

@@ -1,0 +1,125 @@
+{
+  "status": "complete",
+  "purpose": "research",
+  "split": "test",
+  "per_run": [
+    {
+      "seed": 42,
+      "variant": "standard",
+      "recall_at_5": 0.82,
+      "hit_at_5": 0.82,
+      "mrr_at_10": 0.7188730158730158
+    },
+    {
+      "seed": 42,
+      "variant": "hard",
+      "recall_at_5": 0.79,
+      "hit_at_5": 0.79,
+      "mrr_at_10": 0.7166904761904762
+    },
+    {
+      "seed": 42,
+      "variant": "random",
+      "recall_at_5": 0.81,
+      "hit_at_5": 0.81,
+      "mrr_at_10": 0.7301666666666666
+    },
+    {
+      "seed": 43,
+      "variant": "standard",
+      "recall_at_5": 0.8,
+      "hit_at_5": 0.8,
+      "mrr_at_10": 0.7016666666666667
+    },
+    {
+      "seed": 43,
+      "variant": "hard",
+      "recall_at_5": 0.78,
+      "hit_at_5": 0.78,
+      "mrr_at_10": 0.7143134920634922
+    },
+    {
+      "seed": 43,
+      "variant": "random",
+      "recall_at_5": 0.81,
+      "hit_at_5": 0.81,
+      "mrr_at_10": 0.715111111111111
+    },
+    {
+      "seed": 44,
+      "variant": "standard",
+      "recall_at_5": 0.81,
+      "hit_at_5": 0.81,
+      "mrr_at_10": 0.6978333333333333
+    },
+    {
+      "seed": 44,
+      "variant": "hard",
+      "recall_at_5": 0.8,
+      "hit_at_5": 0.8,
+      "mrr_at_10": 0.7161785714285713
+    },
+    {
+      "seed": 44,
+      "variant": "random",
+      "recall_at_5": 0.8,
+      "hit_at_5": 0.8,
+      "mrr_at_10": 0.7072738095238096
+    }
+  ],
+  "aggregate": {
+    "standard": {
+      "recall_at_5": {
+        "mean": 0.81,
+        "sample_std": 0.009999999999999953
+      },
+      "mrr_at_10": {
+        "mean": 0.7061243386243387,
+        "sample_std": 0.01120581053758789
+      }
+    },
+    "hard": {
+      "recall_at_5": {
+        "mean": 0.79,
+        "sample_std": 0.010000000000000009
+      },
+      "mrr_at_10": {
+        "mean": 0.7157275132275132,
+        "sample_std": 0.0012510409707678929
+      }
+    },
+    "random": {
+      "recall_at_5": {
+        "mean": 0.8066666666666666,
+        "sample_std": 0.005773502691896263
+      },
+      "mrr_at_10": {
+        "mean": 0.7175171957671957,
+        "sample_std": 0.011634545954612925
+      }
+    }
+  },
+  "hard_minus_standard_per_seed": [
+    {
+      "seed": 42,
+      "recall_at_5": -0.029999999999999916,
+      "mrr_at_10": -0.0021825396825395638
+    },
+    {
+      "seed": 43,
+      "recall_at_5": -0.020000000000000018,
+      "mrr_at_10": 0.01264682539682549
+    },
+    {
+      "seed": 44,
+      "recall_at_5": -0.010000000000000009,
+      "mrr_at_10": 0.018345238095238026
+    }
+  ],
+  "pretrained": {
+    "recall_at_5": 0.76,
+    "hit_at_5": 0.76,
+    "mrr_at_10": 0.6581944444444444
+  },
+  "interpretation": "Human relevance audit and seed robustness review are required before drawing conclusions."
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visionrag-research"
+version = "0.1.0"
+description = "Controlled hard-negative experiments for document-page text retrieval"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "torch==2.5.1", "sentence-transformers==3.3.1", "transformers==4.46.3",
+  "numpy==1.26.4", "datasets==3.1.0", "Pillow==11.0.0",
+  "PyMuPDF==1.24.14", "matplotlib==3.9.3", "pytesseract==0.3.13",
+  "pyarrow==18.1.0", "pandas==2.2.3", "scipy==1.14.1", "scikit-learn==1.5.2"
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.4"]
+macos = ["pyobjc-framework-Vision==10.3.2; sys_platform == 'darwin'"]
+
+[project.scripts]
+visionrag = "visionrag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

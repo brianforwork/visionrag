@@ -1,0 +1,66 @@
+{
+  "title": "VisionRAG: Do Hard Negatives Help Retrieve Document Pages?",
+  "author": "Dung Ho",
+  "main_slide_count": 8,
+  "optional_appendix_count": 3,
+  "estimated_seconds": 480,
+  "spoken_word_count": 610,
+  "speaker_notes": [
+    {
+      "slide": 1,
+      "target_seconds": 30,
+      "spoken_text": "Hi, I'm Dung. My project is VisionRAG. I studied how to find the right page inside documents containing text, tables, and figures. My main question was whether training with difficult wrong examples would improve retrieval. The answer was more mixed than I expected."
+    },
+    {
+      "slide": 2,
+      "target_seconds": 60,
+      "spoken_text": "Imagine asking, \u201cIn which county are the Greenmount Road projects located?\u201d The answer is inside this table, but many pages contain similar road project language. A retrieval system needs to find the correct page before an answer can be useful. VisionRAG studies this retrieval stage. It does not evaluate generated answers. My research question is whether hard negatives, meaning wrong pages that look relevant to the model, help it distinguish the correct page from convincing alternatives."
+    },
+    {
+      "slide": 3,
+      "target_seconds": 80,
+      "spoken_text": "The pipeline starts with document page images. Tesseract extracts the text, and MiniLM turns that text into a compact numerical representation, called an embedding. The question goes through the same encoder. I compare the embeddings and return the most similar pages. Each page is limited to its first 256 tokens, which keeps the experiment small but can remove useful information. During training, the model learns to bring a question closer to its relevant page. Standard training uses other pages in the batch as negatives. My experimental version adds one difficult negative, selected by the fixed pretrained model. Next, I'll explain the comparison."
+    },
+    {
+      "slide": 4,
+      "target_seconds": 55,
+      "spoken_text": "I used the energy portion of ViDoRe, with two thousand training questions and three hundred validation questions. The held out test has one hundred questions and 971 candidate pages. I compared pretrained MiniLM, standard training, hard negatives, and random negatives. Each trained method used three seeds and the same questions and training steps. Recall at five measures whether the correct page appears among the first five results. MRR also rewards ranking it earlier."
+    },
+    {
+      "slide": 5,
+      "target_seconds": 85,
+      "spoken_text": "Here is the main test result. Pretrained MiniLM found the labeled page in the top five for 76 percent of questions. Standard training reached 81 percent on average. Hard negatives reached 79 percent, and random negatives reached about 80.7 percent. So training helped descriptively, but adding hard negatives did not improve my primary metric. The hard versus standard difference was negative in all three seeds. However, the confidence intervals include zero, so this is not strong evidence of harm. Hard negatives slightly improved average MRR over standard training, suggesting a tradeoff between finding more relevant pages and ranking some pages earlier."
+    },
+    {
+      "slide": 6,
+      "target_seconds": 65,
+      "spoken_text": "The ablation asks whether any change comes from adding a negative, or from choosing a difficult one. Standard training has no extra explicit negative. Random training adds one randomly selected eligible page. Hard training adds one similar eligible page. Random stayed close to standard, while hard was lower on Recall at five. This gives no evidence that the mining strategy contributed a benefit here. The query batches and steps were matched, but compute was not exactly equal because the extra pages also needed encoding."
+    },
+    {
+      "slide": 7,
+      "target_seconds": 65,
+      "spoken_text": "The failures show why better training examples may not be enough. This greenhouse gas table is rotated, and its OCR text is badly corrupted. Every evaluated model missed it in the top ten. Another question asks for a reaction vessel's temperature and pressure. The page contains 200 degrees Celsius and 34.5 bar, but that passage is beyond the input limit. These are plausible bottlenecks, not proven explanations for the score differences. A small negative audit also found ambiguous relevance labels."
+    },
+    {
+      "slide": 8,
+      "target_seconds": 40,
+      "spoken_text": "My answer is that hard negatives did not deliver a demonstrated Recall at five gain in this setting. Standard training was a useful baseline, and the negative result helped identify limits in extraction and evaluation. Next, I would improve OCR, try page chunks, and review uncertain negatives before adding training complexity."
+    }
+  ],
+  "chart": {
+    "metric": "Test Recall@5 (%)",
+    "categories": [
+      "Pretrained",
+      "Standard",
+      "Hard",
+      "Random"
+    ],
+    "values": [
+      76,
+      81,
+      79,
+      80.66666666666667
+    ],
+    "source": "results/test/summary.json"
+  }
+}

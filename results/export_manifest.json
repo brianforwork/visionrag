@@ -1,0 +1,443 @@
+{
+  "policy": "Compact evidence export. Absolute project paths replaced in JSON. Full OCR text, images, weights and caches excluded. Original local files unchanged.",
+  "files": [
+    {
+      "source": "runs/gaivi-final-test/comparison-42/comparisons.json",
+      "export": "results/test/comparison-42/comparisons.json",
+      "source_sha256": "d6003de85dd64511e0cb99aca907ee289ee2c35ea3acc95981763394e6d51887",
+      "export_sha256": "d6003de85dd64511e0cb99aca907ee289ee2c35ea3acc95981763394e6d51887"
+    },
+    {
+      "source": "runs/gaivi-final-test/comparison-42/results.csv",
+      "export": "results/test/comparison-42/results.csv",
+      "source_sha256": "bbd4edabc063eb816e9fa266d7fabfcb5fed8306628bc76eaf68509571f01886",
+      "export_sha256": "bbd4edabc063eb816e9fa266d7fabfcb5fed8306628bc76eaf68509571f01886"
+    },
+    {
+      "source": "runs/gaivi-final-test/comparison-43/comparisons.json",
+      "export": "results/test/comparison-43/comparisons.json",
+      "source_sha256": "ff81432bd697cfe13cb906aa43e835121942fe74f4e11ecd1e7199eb274143be",
+      "export_sha256": "ff81432bd697cfe13cb906aa43e835121942fe74f4e11ecd1e7199eb274143be"
+    },
+    {
+      "source": "runs/gaivi-final-test/comparison-43/results.csv",
+      "export": "results/test/comparison-43/results.csv",
+      "source_sha256": "b7cccbb0205acd4ed5ed348f16e3a4c6b66194dcc8132259e4d67095c77fe813",
+      "export_sha256": "b7cccbb0205acd4ed5ed348f16e3a4c6b66194dcc8132259e4d67095c77fe813"
+    },
+    {
+      "source": "runs/gaivi-final-test/comparison-44/comparisons.json",
+      "export": "results/test/comparison-44/comparisons.json",
+      "source_sha256": "5a5d820b44305af8ae66b88ee85913a5b78d0bce8495f381c42b208386505cb8",
+      "export_sha256": "5a5d820b44305af8ae66b88ee85913a5b78d0bce8495f381c42b208386505cb8"
+    },
+    {
+      "source": "runs/gaivi-final-test/comparison-44/results.csv",
+      "export": "results/test/comparison-44/results.csv",
+      "source_sha256": "3ec075d82362012d248b4ad766edd812bb5d61ff4f174129caebbf1c727f4cfd",
+      "export_sha256": "3ec075d82362012d248b4ad766edd812bb5d61ff4f174129caebbf1c727f4cfd"
+    },
+    {
+      "source": "runs/gaivi-final-test/finalize.json",
+      "export": "results/test/finalize.json",
+      "source_sha256": "8dad5596487cdcf95a2c82ea88e3ea91175c61211ac2e6855a52b4669217a9d7",
+      "export_sha256": "518f5527b0dc9d6c65018143f3209735a655f894432fd5617159fc9511e2d707"
+    },
+    {
+      "source": "runs/gaivi-final-test/hard-42/metrics.json",
+      "export": "results/test/hard-42/metrics.json",
+      "source_sha256": "cda59bcd3f1a0d5f7817c3b8a1f693db7b844acb52ccafb3ccd788a090a77bba",
+      "export_sha256": "cda59bcd3f1a0d5f7817c3b8a1f693db7b844acb52ccafb3ccd788a090a77bba"
+    },
+    {
+      "source": "runs/gaivi-final-test/hard-42/per_query.jsonl",
+      "export": "results/test/hard-42/per_query.jsonl",
+      "source_sha256": "d9ede176a58d8715d103c15f7d94c83118968da525d1a9ed0a869bacd5bbf9a7",
+      "export_sha256": "d9ede176a58d8715d103c15f7d94c83118968da525d1a9ed0a869bacd5bbf9a7"
+    },
+    {
+      "source": "runs/gaivi-final-test/hard-43/metrics.json",
+      "export": "results/test/hard-43/metrics.json",
+      "source_sha256": "f6e0cad37a3f9fc11ef45c1623388501d188da7de458ec9f846fb94a870fb2de",
+      "export_sha256": "f6e0cad37a3f9fc11ef45c1623388501d188da7de458ec9f846fb94a870fb2de"
+    },
+    {
+      "source": "runs/gaivi-final-test/hard-43/per_query.jsonl",
+      "export": "results/test/hard-43/per_query.jsonl",
+      "source_sha256": "6b9605507f7640fbb2f903899a7173cb04df1614b133b9d1baaec732f1992b12",
+      "export_sha256": "6b9605507f7640fbb2f903899a7173cb04df1614b133b9d1baaec732f1992b12"
+    },
+    {
+      "source": "runs/gaivi-final-test/hard-44/metrics.json",
+      "export": "results/test/hard-44/metrics.json",
+      "source_sha256": "f104d0bd70d620127b51d1360f78f2bd8c659e7e4d8f5553009eeef34c2b6764",
+      "export_sha256": "f104d0bd70d620127b51d1360f78f2bd8c659e7e4d8f5553009eeef34c2b6764"
+    },
+    {
+      "source": "runs/gaivi-final-test/hard-44/per_query.jsonl",
+      "export": "results/test/hard-44/per_query.jsonl",
+      "source_sha256": "64eba63f0d69956cd80d1cdad353a23f2a44cec525e0b386feeb758b6b54c8aa",
+      "export_sha256": "64eba63f0d69956cd80d1cdad353a23f2a44cec525e0b386feeb758b6b54c8aa"
+    },
+    {
+      "source": "runs/gaivi-final-test/pretrained/metrics.json",
+      "export": "results/test/pretrained/metrics.json",
+      "source_sha256": "b806b85f2a8eb3c8834757a0ac8410a19d5886d0ee8f74b1b361d8786ee290e3",
+      "export_sha256": "b806b85f2a8eb3c8834757a0ac8410a19d5886d0ee8f74b1b361d8786ee290e3"
+    },
+    {
+      "source": "runs/gaivi-final-test/pretrained/per_query.jsonl",
+      "export": "results/test/pretrained/per_query.jsonl",
+      "source_sha256": "a7c371e0b05f7b787ed0d71ed2ad924df24de241fce22a04eee39c0ec3187c6f",
+      "export_sha256": "a7c371e0b05f7b787ed0d71ed2ad924df24de241fce22a04eee39c0ec3187c6f"
+    },
+    {
+      "source": "runs/gaivi-final-test/random-42/metrics.json",
+      "export": "results/test/random-42/metrics.json",
+      "source_sha256": "97d94e36dc2d9136c1cab7212fefaab4fa9c141d406da7b65b9c7d6da4114a78",
+      "export_sha256": "97d94e36dc2d9136c1cab7212fefaab4fa9c141d406da7b65b9c7d6da4114a78"
+    },
+    {
+      "source": "runs/gaivi-final-test/random-42/per_query.jsonl",
+      "export": "results/test/random-42/per_query.jsonl",
+      "source_sha256": "c1abb65619510bfef98419fef486149fdc2cecbcf4ad6e4b803b085f1bb90e94",
+      "export_sha256": "c1abb65619510bfef98419fef486149fdc2cecbcf4ad6e4b803b085f1bb90e94"
+    },
+    {
+      "source": "runs/gaivi-final-test/random-43/metrics.json",
+      "export": "results/test/random-43/metrics.json",
+      "source_sha256": "bc33a0c3db01127c3feecfaf6ab73dcb73d8fbae85c14e3b08cc04ef53cf0a68",
+      "export_sha256": "bc33a0c3db01127c3feecfaf6ab73dcb73d8fbae85c14e3b08cc04ef53cf0a68"
+    },
+    {
+      "source": "runs/gaivi-final-test/random-43/per_query.jsonl",
+      "export": "results/test/random-43/per_query.jsonl",
+      "source_sha256": "a303369160805c46fc9f28c6f599f8cc150a82213be883aa371cb9f90941f4ca",
+      "export_sha256": "a303369160805c46fc9f28c6f599f8cc150a82213be883aa371cb9f90941f4ca"
+    },
+    {
+      "source": "runs/gaivi-final-test/random-44/metrics.json",
+      "export": "results/test/random-44/metrics.json",
+      "source_sha256": "0a94b1e154e8cf4d15e3760a78b081b72f6d5710b1990680348a2146f8fa5215",
+      "export_sha256": "0a94b1e154e8cf4d15e3760a78b081b72f6d5710b1990680348a2146f8fa5215"
+    },
+    {
+      "source": "runs/gaivi-final-test/random-44/per_query.jsonl",
+      "export": "results/test/random-44/per_query.jsonl",
+      "source_sha256": "6203cef411fa8d944d781c2ae4b93c6f5d8a2256268474bd73ff0b046446d9aa",
+      "export_sha256": "6203cef411fa8d944d781c2ae4b93c6f5d8a2256268474bd73ff0b046446d9aa"
+    },
+    {
+      "source": "runs/gaivi-final-test/standard-42/metrics.json",
+      "export": "results/test/standard-42/metrics.json",
+      "source_sha256": "50330a14e60fc6efe1fec339d51f63251e4f2fa65cc6ecfc0d996a0d339c8531",
+      "export_sha256": "50330a14e60fc6efe1fec339d51f63251e4f2fa65cc6ecfc0d996a0d339c8531"
+    },
+    {
+      "source": "runs/gaivi-final-test/standard-42/per_query.jsonl",
+      "export": "results/test/standard-42/per_query.jsonl",
+      "source_sha256": "8ea1ccbbe234da8c2f0694782a5c61e9feda24758c1fccb0cc71fc11b56bdc9c",
+      "export_sha256": "8ea1ccbbe234da8c2f0694782a5c61e9feda24758c1fccb0cc71fc11b56bdc9c"
+    },
+    {
+      "source": "runs/gaivi-final-test/standard-43/metrics.json",
+      "export": "results/test/standard-43/metrics.json",
+      "source_sha256": "fe09ac7d0841b365ea2544621e57869e67de06d24df87da94d67c6e8af5a1155",
+      "export_sha256": "fe09ac7d0841b365ea2544621e57869e67de06d24df87da94d67c6e8af5a1155"
+    },
+    {
+      "source": "runs/gaivi-final-test/standard-43/per_query.jsonl",
+      "export": "results/test/standard-43/per_query.jsonl",
+      "source_sha256": "7c357acdcd9fdc5f37f0c3b7b1acf7316937d20be9409333d178527beaf03012",
+      "export_sha256": "7c357acdcd9fdc5f37f0c3b7b1acf7316937d20be9409333d178527beaf03012"
+    },
+    {
+      "source": "runs/gaivi-final-test/standard-44/metrics.json",
+      "export": "results/test/standard-44/metrics.json",
+      "source_sha256": "e5109888242018329a4c35c6057ec4ce13c9983b9bdd5e78632360a05adde521",
+      "export_sha256": "e5109888242018329a4c35c6057ec4ce13c9983b9bdd5e78632360a05adde521"
+    },
+    {
+      "source": "runs/gaivi-final-test/standard-44/per_query.jsonl",
+      "export": "results/test/standard-44/per_query.jsonl",
+      "source_sha256": "f7e90cdc8d2508e4287bf0e57e6837e1d173abc5766cc17e3814cc1c61d833e6",
+      "export_sha256": "f7e90cdc8d2508e4287bf0e57e6837e1d173abc5766cc17e3814cc1c61d833e6"
+    },
+    {
+      "source": "runs/gaivi-final-test/summary.json",
+      "export": "results/test/summary.json",
+      "source_sha256": "42882e41f7a2ea6f06b7670ae4ccfb0f69865bb5a7efd8bdb87ecbbf843fe921",
+      "export_sha256": "42882e41f7a2ea6f06b7670ae4ccfb0f69865bb5a7efd8bdb87ecbbf843fe921"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-42/evaluation/metrics.json",
+      "export": "results/validation/hard-42/evaluation/metrics.json",
+      "source_sha256": "214268bbb6088b5633a94617d1f0322a51fb05eee3f9e1a376a0835c938a6019",
+      "export_sha256": "214268bbb6088b5633a94617d1f0322a51fb05eee3f9e1a376a0835c938a6019"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-42/evaluation/per_query.jsonl",
+      "export": "results/validation/hard-42/evaluation/per_query.jsonl",
+      "source_sha256": "cf6899156d76c52b16d3c804a2fa26e8f5f9c81f445f08234efa571dea5a6f55",
+      "export_sha256": "cf6899156d76c52b16d3c804a2fa26e8f5f9c81f445f08234efa571dea5a6f55"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-42/history.json",
+      "export": "results/validation/hard-42/history.json",
+      "source_sha256": "7642f2a8a234150066add4e231317b16a017e667d636d324354d97bdfbd15c3a",
+      "export_sha256": "7642f2a8a234150066add4e231317b16a017e667d636d324354d97bdfbd15c3a"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-42/run.json",
+      "export": "results/validation/hard-42/run.json",
+      "source_sha256": "8caea79be382741a68dd50c026bea4d3091b715e3c096d0118c8831f2784b3b9",
+      "export_sha256": "8caea79be382741a68dd50c026bea4d3091b715e3c096d0118c8831f2784b3b9"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-43/evaluation/metrics.json",
+      "export": "results/validation/hard-43/evaluation/metrics.json",
+      "source_sha256": "7352ecccf6c767edabd96e5ae8a8c601d0f13068a48c948b59fd22ded2f6f2f8",
+      "export_sha256": "7352ecccf6c767edabd96e5ae8a8c601d0f13068a48c948b59fd22ded2f6f2f8"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-43/evaluation/per_query.jsonl",
+      "export": "results/validation/hard-43/evaluation/per_query.jsonl",
+      "source_sha256": "8976551a9f216b3fce06c1ec77f7b8c5395038a76742eab25531114b39c63b6f",
+      "export_sha256": "8976551a9f216b3fce06c1ec77f7b8c5395038a76742eab25531114b39c63b6f"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-43/history.json",
+      "export": "results/validation/hard-43/history.json",
+      "source_sha256": "aa0ad9d29a5342248876ccf1e251132790b1e120aa629abd9f26a7c05a6241a8",
+      "export_sha256": "aa0ad9d29a5342248876ccf1e251132790b1e120aa629abd9f26a7c05a6241a8"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-43/run.json",
+      "export": "results/validation/hard-43/run.json",
+      "source_sha256": "745fc5eadd23cd490287e0525b19758ae57d98eb10179996b41ac54fbbc214ad",
+      "export_sha256": "745fc5eadd23cd490287e0525b19758ae57d98eb10179996b41ac54fbbc214ad"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-44/evaluation/metrics.json",
+      "export": "results/validation/hard-44/evaluation/metrics.json",
+      "source_sha256": "0512ed1f5ccd1e67bc1faf7b9f0d6c9acdb485dab1a4e184902e3529a248a4b5",
+      "export_sha256": "0512ed1f5ccd1e67bc1faf7b9f0d6c9acdb485dab1a4e184902e3529a248a4b5"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-44/evaluation/per_query.jsonl",
+      "export": "results/validation/hard-44/evaluation/per_query.jsonl",
+      "source_sha256": "bac06a6dfa225a341fe71e57709731945e7a5c7817b85893ad8f345e66fa703b",
+      "export_sha256": "bac06a6dfa225a341fe71e57709731945e7a5c7817b85893ad8f345e66fa703b"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-44/history.json",
+      "export": "results/validation/hard-44/history.json",
+      "source_sha256": "3d20854bb27535048f67a6cbe91847debe23f039d92a6f412e8464579f5462cb",
+      "export_sha256": "3d20854bb27535048f67a6cbe91847debe23f039d92a6f412e8464579f5462cb"
+    },
+    {
+      "source": "runs/gaivi-full-validation/hard-44/run.json",
+      "export": "results/validation/hard-44/run.json",
+      "source_sha256": "3d3ab29b392b2275cec44eefd479f7cb868a898aa1b8f27b6b95f038ca700c6c",
+      "export_sha256": "3d3ab29b392b2275cec44eefd479f7cb868a898aa1b8f27b6b95f038ca700c6c"
+    },
+    {
+      "source": "runs/gaivi-full-validation/pretrained/metrics.json",
+      "export": "results/validation/pretrained/metrics.json",
+      "source_sha256": "6e2969a935b48a97972728b3a3db6c49889957031eb00a5a72dcdc5ed1b0e771",
+      "export_sha256": "6e2969a935b48a97972728b3a3db6c49889957031eb00a5a72dcdc5ed1b0e771"
+    },
+    {
+      "source": "runs/gaivi-full-validation/pretrained/per_query.jsonl",
+      "export": "results/validation/pretrained/per_query.jsonl",
+      "source_sha256": "8e0060cb8644adbb33299e13f571fcce533d4992d75d49d12898acdb50abeec2",
+      "export_sha256": "8e0060cb8644adbb33299e13f571fcce533d4992d75d49d12898acdb50abeec2"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-42/evaluation/metrics.json",
+      "export": "results/validation/random-42/evaluation/metrics.json",
+      "source_sha256": "26f58c571f584c36cb0cc9b2605fc8d0204e581ba5a77925214e62162ce43e21",
+      "export_sha256": "26f58c571f584c36cb0cc9b2605fc8d0204e581ba5a77925214e62162ce43e21"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-42/evaluation/per_query.jsonl",
+      "export": "results/validation/random-42/evaluation/per_query.jsonl",
+      "source_sha256": "f7c5ccdbf5a131bf571c35118af2ebb42993f3c4416f2b209abb1650e5907e11",
+      "export_sha256": "f7c5ccdbf5a131bf571c35118af2ebb42993f3c4416f2b209abb1650e5907e11"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-42/history.json",
+      "export": "results/validation/random-42/history.json",
+      "source_sha256": "eb5a324af276b0758e39162eb19c6cd018d307322c7f2d16864c3b2790a9d73e",
+      "export_sha256": "eb5a324af276b0758e39162eb19c6cd018d307322c7f2d16864c3b2790a9d73e"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-42/run.json",
+      "export": "results/validation/random-42/run.json",
+      "source_sha256": "4fa341cf7ab67d1bee10724face1956d86956dba1b4b032397ad8ec885a7580d",
+      "export_sha256": "4fa341cf7ab67d1bee10724face1956d86956dba1b4b032397ad8ec885a7580d"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-43/evaluation/metrics.json",
+      "export": "results/validation/random-43/evaluation/metrics.json",
+      "source_sha256": "feb1626a3f3581ba22619ec37803bcd88fb891c897c9a5dc1945bc4cad64c40b",
+      "export_sha256": "feb1626a3f3581ba22619ec37803bcd88fb891c897c9a5dc1945bc4cad64c40b"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-43/evaluation/per_query.jsonl",
+      "export": "results/validation/random-43/evaluation/per_query.jsonl",
+      "source_sha256": "90375b8d22fbf6148545acc7d499bd9817768e274d4969c4aa1a3fab398bbd24",
+      "export_sha256": "90375b8d22fbf6148545acc7d499bd9817768e274d4969c4aa1a3fab398bbd24"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-43/history.json",
+      "export": "results/validation/random-43/history.json",
+      "source_sha256": "e574f00c574364214a0c84ee2a7b1820b3080915da99c8e04a497ac4a4215327",
+      "export_sha256": "e574f00c574364214a0c84ee2a7b1820b3080915da99c8e04a497ac4a4215327"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-43/run.json",
+      "export": "results/validation/random-43/run.json",
+      "source_sha256": "f255a1811f05768700989d97f85321c75a5486a23a41f5a85c0d2d4a773fbd86",
+      "export_sha256": "f255a1811f05768700989d97f85321c75a5486a23a41f5a85c0d2d4a773fbd86"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-44/evaluation/metrics.json",
+      "export": "results/validation/random-44/evaluation/metrics.json",
+      "source_sha256": "c5c0008f0397b32abc023c730b1273b43ccc23f58d8b97dc8e4e414561fa8fc4",
+      "export_sha256": "c5c0008f0397b32abc023c730b1273b43ccc23f58d8b97dc8e4e414561fa8fc4"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-44/evaluation/per_query.jsonl",
+      "export": "results/validation/random-44/evaluation/per_query.jsonl",
+      "source_sha256": "d885ee8353c066a20b9cde501f5812030da008bf8792f0a2e04ee0cd37236a14",
+      "export_sha256": "d885ee8353c066a20b9cde501f5812030da008bf8792f0a2e04ee0cd37236a14"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-44/history.json",
+      "export": "results/validation/random-44/history.json",
+      "source_sha256": "6d0c1ba02c784e74e899e26eee0a9e279fc42af933a0d43121f99941aa01fe73",
+      "export_sha256": "6d0c1ba02c784e74e899e26eee0a9e279fc42af933a0d43121f99941aa01fe73"
+    },
+    {
+      "source": "runs/gaivi-full-validation/random-44/run.json",
+      "export": "results/validation/random-44/run.json",
+      "source_sha256": "a32275873eac3a141b1dbdbe6b218c3111c35e48259f92beb7918e504eeb52c4",
+      "export_sha256": "a32275873eac3a141b1dbdbe6b218c3111c35e48259f92beb7918e504eeb52c4"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-42/evaluation/metrics.json",
+      "export": "results/validation/standard-42/evaluation/metrics.json",
+      "source_sha256": "10ca1c75e177076619c8c4217d468e9874d4a489f4a11d7878c14508a3386272",
+      "export_sha256": "10ca1c75e177076619c8c4217d468e9874d4a489f4a11d7878c14508a3386272"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-42/evaluation/per_query.jsonl",
+      "export": "results/validation/standard-42/evaluation/per_query.jsonl",
+      "source_sha256": "e1c0cc7b33cf7dca19809397e2e56a175995d952ae079e8b86f30e6e1bab0568",
+      "export_sha256": "e1c0cc7b33cf7dca19809397e2e56a175995d952ae079e8b86f30e6e1bab0568"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-42/history.json",
+      "export": "results/validation/standard-42/history.json",
+      "source_sha256": "d3a23e611bede346efe1ea3471983965c20ea1ec0eceafb92ed675df2155c2cc",
+      "export_sha256": "d3a23e611bede346efe1ea3471983965c20ea1ec0eceafb92ed675df2155c2cc"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-42/run.json",
+      "export": "results/validation/standard-42/run.json",
+      "source_sha256": "fffd557b392130b36677da9863d9d67500a53a8ded91b1338347aea75ef0c318",
+      "export_sha256": "fffd557b392130b36677da9863d9d67500a53a8ded91b1338347aea75ef0c318"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-43/evaluation/metrics.json",
+      "export": "results/validation/standard-43/evaluation/metrics.json",
+      "source_sha256": "a6ce9dc2050a81874029483c6731ea43cc9440917ea03312b9bc9ed68894b80f",
+      "export_sha256": "a6ce9dc2050a81874029483c6731ea43cc9440917ea03312b9bc9ed68894b80f"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-43/evaluation/per_query.jsonl",
+      "export": "results/validation/standard-43/evaluation/per_query.jsonl",
+      "source_sha256": "46a104e85f3b39ffb627299399410802a60b8b8d7e1eb0b10d5da01e2966444c",
+      "export_sha256": "46a104e85f3b39ffb627299399410802a60b8b8d7e1eb0b10d5da01e2966444c"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-43/history.json",
+      "export": "results/validation/standard-43/history.json",
+      "source_sha256": "be14ba4b0718d98e8bf0799e633f70ad30aae197e3a8786dffa3b8218a27e2dc",
+      "export_sha256": "be14ba4b0718d98e8bf0799e633f70ad30aae197e3a8786dffa3b8218a27e2dc"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-43/run.json",
+      "export": "results/validation/standard-43/run.json",
+      "source_sha256": "7eb0575f09160f226ba2a18e93d9442137a9456d3866752e832cf52c741c4ff0",
+      "export_sha256": "7eb0575f09160f226ba2a18e93d9442137a9456d3866752e832cf52c741c4ff0"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-44/evaluation/metrics.json",
+      "export": "results/validation/standard-44/evaluation/metrics.json",
+      "source_sha256": "1959adb74dda882cf326146d0440bff862a90624d5ac6b393be671646e45589a",
+      "export_sha256": "1959adb74dda882cf326146d0440bff862a90624d5ac6b393be671646e45589a"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-44/evaluation/per_query.jsonl",
+      "export": "results/validation/standard-44/evaluation/per_query.jsonl",
+      "source_sha256": "14a7cdfc0d5bc0a77ceb71b390f532a54a25f2ed446a97696b852f62c4e009f9",
+      "export_sha256": "14a7cdfc0d5bc0a77ceb71b390f532a54a25f2ed446a97696b852f62c4e009f9"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-44/history.json",
+      "export": "results/validation/standard-44/history.json",
+      "source_sha256": "a58b580b3dcaf75f6580552dc0c662896adec938a5f45484fade7a8da703148e",
+      "export_sha256": "a58b580b3dcaf75f6580552dc0c662896adec938a5f45484fade7a8da703148e"
+    },
+    {
+      "source": "runs/gaivi-full-validation/standard-44/run.json",
+      "export": "results/validation/standard-44/run.json",
+      "source_sha256": "6b097907fbe651f40f6edd11f072d75e8a8db299042e269bfe1d67ea7d1ad0c0",
+      "export_sha256": "6b097907fbe651f40f6edd11f072d75e8a8db299042e269bfe1d67ea7d1ad0c0"
+    },
+    {
+      "source": "runs/gaivi-full-validation/summary.json",
+      "export": "results/validation/summary.json",
+      "source_sha256": "0b27fb015c813ce73365bb96d4c63aa1679ca6e7929510e5aeadc0066d9a304c",
+      "export_sha256": "0b27fb015c813ce73365bb96d4c63aa1679ca6e7929510e5aeadc0066d9a304c"
+    },
+    {
+      "source": "runs/presentation-evidence/audit_summary.json",
+      "export": "results/audit/audit_summary.json",
+      "source_sha256": "9ae2c800b03a37ac165bb9b8da2d7489ea8d8ac1492a83183acc64cd622c20bc",
+      "export_sha256": "9ae2c800b03a37ac165bb9b8da2d7489ea8d8ac1492a83183acc64cd622c20bc"
+    },
+    {
+      "source": "runs/presentation-evidence/review_annotations.json",
+      "export": "results/audit/review_annotations.json",
+      "source_sha256": "da40fa44d4e754362ef45f3482fe9a5fd7f61b3d19b75bc87c0454818d10007c",
+      "export_sha256": "da40fa44d4e754362ef45f3482fe9a5fd7f61b3d19b75bc87c0454818d10007c"
+    },
+    {
+      "source": "runs/presentation-evidence/verified_results.json",
+      "export": "results/audit/verified_results.json",
+      "source_sha256": "02405c3ea54f3ea0747dcd4846ea1f9efdc736980c5e6c15683aac659557601c",
+      "export_sha256": "02405c3ea54f3ea0747dcd4846ea1f9efdc736980c5e6c15683aac659557601c"
+    },
+    {
+      "source": "data/gaivi-energy/manifest.json",
+      "export": "results/data_manifest.json",
+      "source_sha256": "517624d2efedad324fa9a305fad4a558336d6734674be102ac8f80e1f82370f9",
+      "export_sha256": "517624d2efedad324fa9a305fad4a558336d6734674be102ac8f80e1f82370f9"
+    },
+    {
+      "source": "runs/presentation-evidence/negative_audit_reviewed.csv",
+      "export": "results/audit/negative_audit_reviewed.csv",
+      "source_sha256": "d8f2f02ca46b126bd5bf022420d4c9e087141174b31b0b521c48df9415377b0f",
+      "export_sha256": "e8360bc3eeb3a17f9ba0b7f22fd9d14d67866d4832d12a7ae8a55df1620dc050"
+    },
+    {
+      "source": "runs/presentation-evidence/evaluation_audit_reviewed.csv",
+      "export": "results/audit/evaluation_audit_reviewed.csv",
+      "source_sha256": "5bfd6a5ac4b88194df30a760055efd566f84e3c52120ae637c192632cc62a79a",
+      "export_sha256": "d99ddd01a3bc6cf5c95a91e55450ad721ef74d9e83a417e4c6c38eaf0538830b"
+    }
+  ]
+}

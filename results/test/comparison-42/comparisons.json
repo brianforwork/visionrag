@@ -1,0 +1,77 @@
+{
+  "purpose": "research",
+  "comparisons": {
+    "hard_minus_standard": {
+      "recall_at_5": {
+        "delta": -0.03,
+        "ci95": [
+          -0.09278350515463918,
+          0.015509979857168928
+        ],
+        "document_groups": 41,
+        "bootstrap_samples": 5000,
+        "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+      },
+      "mrr_at_10": {
+        "delta": -0.0021825396825396813,
+        "ci95": [
+          -0.04731937053600913,
+          0.04851522298456248
+        ],
+        "document_groups": 41,
+        "bootstrap_samples": 5000,
+        "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+      }
+    },
+    "random_minus_standard": {
+      "recall_at_5": {
+        "delta": -0.01,
+        "ci95": [
+          -0.03571428571428571,
+          0.0
+        ],
+        "document_groups": 41,
+        "bootstrap_samples": 5000,
+        "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+      },
+      "mrr_at_10": {
+        "delta": 0.011293650793650793,
+        "ci95": [
+          -0.0004043674533780379,
+          0.02729323342066059
+        ],
+        "document_groups": 41,
+        "bootstrap_samples": 5000,
+        "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+      }
+    },
+    "pretrained_minus_standard": {
+      "recall_at_5": {
+        "delta": -0.06,
+        "ci95": [
+          -0.125,
+          0.0
+        ],
+        "document_groups": 41,
+        "bootstrap_samples": 5000,
+        "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+      },
+      "mrr_at_10": {
+        "delta": -0.06067857142857143,
+        "ci95": [
+          -0.11098563390565247,
+          -0.019869004619391617
+        ],
+        "document_groups": 41,
+        "bootstrap_samples": 5000,
+        "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+      }
+    }
+  },
+  "evaluations": {
+    "standard": "runs/final-test/standard-42",
+    "hard": "runs/final-test/hard-42",
+    "random": "runs/final-test/random-42",
+    "pretrained": "runs/final-test/pretrained"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "status": "complete",
+  "purpose": "research",
+  "split": "validation",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "per_run": [
+    {
+      "seed": 42,
+      "variant": "standard",
+      "recall_at_5": 0.82,
+      "hit_at_5": 0.82,
+      "mrr_at_10": 0.7079510582010582
+    },
+    {
+      "seed": 42,
+      "variant": "hard",
+      "recall_at_5": 0.81,
+      "hit_at_5": 0.81,
+      "mrr_at_10": 0.7139484126984127
+    },
+    {
+      "seed": 42,
+      "variant": "random",
+      "recall_at_5": 0.8266666666666667,
+      "hit_at_5": 0.8266666666666667,
+      "mrr_at_10": 0.7058902116402116
+    },
+    {
+      "seed": 42,
+      "variant": "pretrained",
+      "recall_at_5": 0.78,
+      "hit_at_5": 0.78,
+      "mrr_at_10": 0.6871203703703703
+    },
+    {
+      "seed": 43,
+      "variant": "standard",
+      "recall_at_5": 0.8033333333333333,
+      "hit_at_5": 0.8033333333333333,
+      "mrr_at_10": 0.7156865079365079
+    },
+    {
+      "seed": 43,
+      "variant": "hard",
+      "recall_at_5": 0.8166666666666667,
+      "hit_at_5": 0.8166666666666667,
+      "mrr_at_10": 0.6980846560846561
+    },
+    {
+      "seed": 43,
+      "variant": "random",
+      "recall_at_5": 0.81,
+      "hit_at_5": 0.81,
+      "mrr_at_10": 0.7160661375661376
+    },
+    {
+      "seed": 43,
+      "variant": "pretrained",
+      "recall_at_5": 0.78,
+      "hit_at_5": 0.78,
+      "mrr_at_10": 0.6871203703703703
+    },
+    {
+      "seed": 44,
+      "variant": "standard",
+      "recall_at_5": 0.8033333333333333,
+      "hit_at_5": 0.8033333333333333,
+      "mrr_at_10": 0.7216269841269841
+    },
+    {
+      "seed": 44,
+      "variant": "hard",
+      "recall_at_5": 0.8066666666666666,
+      "hit_at_5": 0.8066666666666666,
+      "mrr_at_10": 0.7032738095238096
+    },
+    {
+      "seed": 44,
+      "variant": "random",
+      "recall_at_5": 0.82,
+      "hit_at_5": 0.82,
+      "mrr_at_10": 0.7255171957671958
+    },
+    {
+      "seed": 44,
+      "variant": "pretrained",
+      "recall_at_5": 0.78,
+      "hit_at_5": 0.78,
+      "mrr_at_10": 0.6871203703703703
+    }
+  ],
+  "aggregate": {
+    "pretrained": {
+      "recall_at_5": {
+        "mean": 0.7799999999999999,
+        "sample_std": null
+      },
+      "mrr_at_10": {
+        "mean": 0.6871203703703704,
+        "sample_std": null
+      }
+    },
+    "standard": {
+      "recall_at_5": {
+        "mean": 0.8088888888888889,
+        "sample_std": 0.00962250448649373
+      },
+      "mrr_at_10": {
+        "mean": 0.7150881834215167,
+        "sample_std": 0.006857567473367125
+      }
+    },
+    "hard": {
+      "recall_at_5": {
+        "mean": 0.8111111111111112,
+        "sample_std": 0.005091750772173152
+      },
+      "mrr_at_10": {
+        "mean": 0.7051022927689594,
+        "sample_std": 0.008088399514642684
+      }
+    },
+    "random": {
+      "recall_at_5": {
+        "mean": 0.8188888888888889,
+        "sample_std": 0.008388704928078576
+      },
+      "mrr_at_10": {
+        "mean": 0.7158245149911817,
+        "sample_std": 0.009815722723354011
+      }
+    }
+  },
+  "note": "Pretrained is evaluated once; repeated table entries are not independent runs."
+}

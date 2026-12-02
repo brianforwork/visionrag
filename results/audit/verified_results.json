@@ -1,0 +1,84 @@
+{
+  "integrity": "passed",
+  "queries": 100,
+  "pool_pages": 971,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "table": [
+    {
+      "method": "pretrained",
+      "recall_at_5": 0.76,
+      "hit_at_5": 0.76,
+      "mrr_at_10": 0.6581944444444444,
+      "recall_at_5_sample_std": null,
+      "mrr_at_10_sample_std": null
+    },
+    {
+      "method": "standard",
+      "mean_training_seconds": 28.3748316502509,
+      "recall_at_5": 0.81,
+      "recall_at_5_sample_std": 0.009999999999999953,
+      "mrr_at_10": 0.7061243386243385,
+      "mrr_at_10_sample_std": 0.01120581053758789
+    },
+    {
+      "method": "hard",
+      "mean_training_seconds": 34.88363319914788,
+      "recall_at_5": 0.79,
+      "recall_at_5_sample_std": 0.010000000000000009,
+      "mrr_at_10": 0.7157275132275133,
+      "mrr_at_10_sample_std": 0.0012510409707678929
+    },
+    {
+      "method": "random",
+      "mean_training_seconds": 35.324565434052296,
+      "recall_at_5": 0.8066666666666668,
+      "recall_at_5_sample_std": 0.005773502691896263,
+      "mrr_at_10": 0.7175171957671957,
+      "mrr_at_10_sample_std": 0.011634545954612925
+    }
+  ],
+  "recall_difference_intervals": [
+    {
+      "seed": 42,
+      "delta": -0.03,
+      "ci95": [
+        -0.09278350515463918,
+        0.015509979857168928
+      ],
+      "document_groups": 41,
+      "bootstrap_samples": 5000,
+      "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+    },
+    {
+      "seed": 43,
+      "delta": -0.02,
+      "ci95": [
+        -0.07894736842105263,
+        0.03669724770642202
+      ],
+      "document_groups": 41,
+      "bootstrap_samples": 5000,
+      "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+    },
+    {
+      "seed": 44,
+      "delta": -0.01,
+      "ci95": [
+        -0.056818181818181816,
+        0.03361344537815126
+      ],
+      "document_groups": 41,
+      "bootstrap_samples": 5000,
+      "method": "Paired document-cluster percentile bootstrap; conditional on these trained runs"
+    }
+  ],
+  "training_seconds_total": 295.74909085035324,
+  "audit_images_requested": 146,
+  "manual_audit_completed": false,
+  "source_summary_sha256": "42882e41f7a2ea6f06b7670ae4ccfb0f69865bb5a7efd8bdb87ecbbf843fe921",
+  "conclusion": "No demonstrated Recall@5 benefit from hard negatives; mean MRR is slightly higher. Recall intervals include zero."
+}

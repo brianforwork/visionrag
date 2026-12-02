@@ -1,0 +1,724 @@
+{
+  "source_sha256": {
+    "negative_audit": "15bbff711ae214612c963fb3f3e5449fd006b2b50cbc6e04e631b7b7f8235f4c",
+    "evaluation_audit": "f2a4a788e46e7f46fac05d30bf74e927fee43769d85967230a01cadaa4867fe2"
+  },
+  "basis": "Qualitative review of OCR text and page images. Single review; ambiguous/likely labels are not independently adjudicated.",
+  "page_kind_rule": "Dominant page structure; mixed means substantial text plus chart/table/photo/flow diagram. Small incidental graphics do not force mixed.",
+  "extraction_quality_rule": "good: readable relevant prose/list; layout_loss: structure, association, formula or graphic information flattened; poor: severe OCR corruption. Not a measured character error rate.",
+  "negative_review": [
+    {
+      "audit_index": 0,
+      "query_id": "637e8cd2241122b5a2bbc3f6",
+      "negative_page_id": "aeaa7dd69628dd7107f0cafc",
+      "decision": "no_answer_found",
+      "notes": "ISO storage planning is related to transmission, but does not give objections to the proposed interregional requirements."
+    },
+    {
+      "audit_index": 1,
+      "query_id": "bcb29b3968cd5ce706b97fea",
+      "negative_page_id": "19bc610181db7de519bbc147",
+      "decision": "no_answer_found",
+      "notes": "High-speed rail economic-impact endnotes do not report 2022 US retirement assets."
+    },
+    {
+      "audit_index": 2,
+      "query_id": "3cb6bcd3f25d885555b65847",
+      "negative_page_id": "e7672a41ffee42f9c8361d2c",
+      "decision": "no_answer_found",
+      "notes": "A nuclear emergency title page matches the topic but supplies no preparedness or recovery actions."
+    },
+    {
+      "audit_index": 3,
+      "query_id": "65596f653a868e5eae19dacd",
+      "negative_page_id": "a1fe79ba578ca9a23fd5ff22",
+      "decision": "no_answer_found",
+      "notes": "Oil-security cost premiums differ from the Blume estimator for financial market risk."
+    },
+    {
+      "audit_index": 4,
+      "query_id": "c332734f4e42f9bfb994279a",
+      "negative_page_id": "325823d969222b18854bc5ff",
+      "decision": "ambiguous",
+      "notes": "The query says only this page, without a topic or entity. The candidate contains information too; relevance is under-specified."
+    },
+    {
+      "audit_index": 5,
+      "query_id": "a36b9db30829d3a04a6a962b",
+      "negative_page_id": "65a522256e32719cc2c29c6c",
+      "decision": "no_answer_found",
+      "notes": "A regulatory-framework section divider contains no specific Final Rule reforms."
+    },
+    {
+      "audit_index": 6,
+      "query_id": "90729fb535f2c6f9eedc868a",
+      "negative_page_id": "e75db7bbd5077fcc00b44060",
+      "decision": "ambiguous",
+      "notes": "The candidate proposes methods to overcome autonomous-driving test obstacles, while the labeled page concerns the Buffalo Principles and legal barriers. Query wording does not distinguish these scopes."
+    },
+    {
+      "audit_index": 7,
+      "query_id": "b6ab4a430a29fb5fed08de94",
+      "negative_page_id": "7d32345de29fd4a9cfa1e2d8",
+      "decision": "no_answer_found",
+      "notes": "Enthalpy and Maxwell relations do not define the condensation boundary-layer thickness terms in the labeled page."
+    },
+    {
+      "audit_index": 8,
+      "query_id": "09914ebff5d419e340712e30",
+      "negative_page_id": "3514520167f8fe511fb071dc",
+      "decision": "no_answer_found",
+      "notes": "Model-selection criteria do not name the capacity-expansion planning tools in the labeled comparison table."
+    },
+    {
+      "audit_index": 9,
+      "query_id": "fab83cb301a52d08bb740448",
+      "negative_page_id": "d1242c6b4cf79aa16178fc7a",
+      "decision": "no_answer_found",
+      "notes": "Hydrogen/nitrogen gas-property tables do not relate helium balloon pressure to material stretch."
+    },
+    {
+      "audit_index": 10,
+      "query_id": "cbcac4b77dd5754bc759efa5",
+      "negative_page_id": "3e913f89e1e40e821dc830a9",
+      "decision": "no_answer_found",
+      "notes": "Exchange-rate volatility/diversification is distinct from time trends in correlation of domestic and international investment returns."
+    },
+    {
+      "audit_index": 11,
+      "query_id": "a8d9fc0d41dc680703122207",
+      "negative_page_id": "922c684cdeb97863f753c8d9",
+      "decision": "no_answer_found",
+      "notes": "This is an energy building-code webinar cover, not error-correcting Hamming codes."
+    },
+    {
+      "audit_index": 12,
+      "query_id": "801b4fa5b2d8a12e8d2ea8e5",
+      "negative_page_id": "6f3ef4ae84ecd86228170346",
+      "decision": "no_answer_found",
+      "notes": "Solar-policy endnotes discuss capacity and sources, but do not quantify California big-box-store greenhouse gas savings."
+    },
+    {
+      "audit_index": 13,
+      "query_id": "70e658c8b06fc9a23da78e4a",
+      "negative_page_id": "2424ee562846e0b2d53113a3",
+      "decision": "no_answer_found",
+      "notes": "Funding a New York energy policy institute is different from municipal funding tiers by municipality size."
+    },
+    {
+      "audit_index": 14,
+      "query_id": "602b417d188653994c6f5474",
+      "negative_page_id": "da04484d2de57536a4588917",
+      "decision": "no_answer_found",
+      "notes": "Wind energy-production charts and a four-turbine example do not identify the Land 3 capacity requested."
+    },
+    {
+      "audit_index": 15,
+      "query_id": "90edeb77edbdaa1dca510c3c",
+      "negative_page_id": "2319467ca004ab608c92ab46",
+      "decision": "no_answer_found",
+      "notes": "Project cost-benefit appraisal differs from bottom-up measurement of a non-financial liability."
+    },
+    {
+      "audit_index": 16,
+      "query_id": "ebe21da20c2f7a792266cd1c",
+      "negative_page_id": "42899bb0e6c5bfc6d519efc7",
+      "decision": "no_answer_found",
+      "notes": "A Big Oil hearing cover does not identify the residual oil type discussed on the labeled page."
+    },
+    {
+      "audit_index": 17,
+      "query_id": "f4bc7bb84ae198e2d424c001",
+      "negative_page_id": "5dfd241764c3d2a23f94ede2",
+      "decision": "ambiguous",
+      "notes": "The candidate lists proposal submissions, while the labeled page lists metal-fabrication submittals. The query has no distinguishing project or document reference."
+    },
+    {
+      "audit_index": 18,
+      "query_id": "84c209a90ee4d7ad0b1d4a1e",
+      "negative_page_id": "5fe1ebee57d3d48d3e967330",
+      "decision": "no_answer_found",
+      "notes": "Liquid-vapor mixture equations do not explain the extensive/intensive property distinction."
+    },
+    {
+      "audit_index": 19,
+      "query_id": "ba902e505e509e2bd0852c48",
+      "negative_page_id": "97f1a023285c2e8a7fe70481",
+      "decision": "no_answer_found",
+      "notes": "Plant investment-cost accounting does not explain capacity-weighted technology averages and capacity factors."
+    },
+    {
+      "audit_index": 20,
+      "query_id": "7da02703e4fddcece4a3d442",
+      "negative_page_id": "c80094dfb136a2cc56efadf0",
+      "decision": "no_answer_found",
+      "notes": "MIGA investment guarantees do not define the purpose of the Indian agency IREDA."
+    },
+    {
+      "audit_index": 21,
+      "query_id": "633a074381d67a214ed75880",
+      "negative_page_id": "909968efdde4b91990b0d079",
+      "decision": "no_answer_found",
+      "notes": "A global sector-emissions chart does not describe the EPA actions for electric generating units."
+    },
+    {
+      "audit_index": 22,
+      "query_id": "6019057aa349410b5025d44e",
+      "negative_page_id": "dea35e19b5a28b44a6401d72",
+      "decision": "no_answer_found",
+      "notes": "Fuel-share scenario charts do not specify an alcohol-to-ester reaction molar ratio."
+    },
+    {
+      "audit_index": 23,
+      "query_id": "9ffa12a59dfe811a340de074",
+      "negative_page_id": "43c0b5c718d9e98c063ccfab",
+      "decision": "no_answer_found",
+      "notes": "Vehicle-mass fatality-risk estimates do not give the DFV probability-weighted valuation scenario."
+    },
+    {
+      "audit_index": 24,
+      "query_id": "2abfd6cd47cd80ecf76f48d7",
+      "negative_page_id": "1a7312e1915588e9c244bc19",
+      "decision": "ambiguous",
+      "notes": "The candidate discusses overcoming renewable deployment barriers in another report. The query does not name which report, making scope ambiguous."
+    },
+    {
+      "audit_index": 25,
+      "query_id": "1f07a26e606ac4052bfeb2ed",
+      "negative_page_id": "58d97a0c612b18dc315c9fd8",
+      "decision": "ambiguous",
+      "notes": "The candidate gives research findings about successful demand response/efficiency integration. The labeled page concerns consumer engagement; the broad query could admit both."
+    },
+    {
+      "audit_index": 26,
+      "query_id": "d88b9c8b6832e0373fa42532",
+      "negative_page_id": "b4053f9d8d0544d5321d0bd2",
+      "decision": "no_answer_found",
+      "notes": "Constant-pressure water entropy and Maxwell relations do not give the constant-volume ideal-gas relationship."
+    },
+    {
+      "audit_index": 27,
+      "query_id": "0501197e464ebfb00cdb6102",
+      "negative_page_id": "c283e5711232ff11b0703446",
+      "decision": "ambiguous",
+      "notes": "Candidate participants describe unmet expectations and poor engagement in another study. The question does not identify the intended participants or meeting."
+    },
+    {
+      "audit_index": 28,
+      "query_id": "43b6c3ff23d703c9f635ab4f",
+      "negative_page_id": "063eaa01e6184fa4c6be5ea7",
+      "decision": "no_answer_found",
+      "notes": "Renewable-fuel energy-accounting variables do not explain selectivity of partial versus total oxidation reactions."
+    },
+    {
+      "audit_index": 29,
+      "query_id": "0b6d13a41f0d5eb7b17a9014",
+      "negative_page_id": "b822c0a58bed1ad2b46ef5cf",
+      "decision": "no_answer_found",
+      "notes": "Ceramic-society lifetime awards differ from the midstream Award of Excellence requested."
+    },
+    {
+      "audit_index": 30,
+      "query_id": "85dbaa6638f9b355b09981b1",
+      "negative_page_id": "47f2620ba89d7b55ca57a330",
+      "decision": "no_answer_found",
+      "notes": "General home daylighting advice does not describe design decisions for the specific multipurpose room."
+    },
+    {
+      "audit_index": 31,
+      "query_id": "ef01c23b63f6111091e9ba7a",
+      "negative_page_id": "176cade39d7f8dbf4377f82f",
+      "decision": "likely_false_negative",
+      "notes": "The candidate explicitly cites DOE hydrogen resources and NREL hydrogen research. It can answer the broadly worded hydrogen-source question, making it a likely unannotated relevant page."
+    },
+    {
+      "audit_index": 32,
+      "query_id": "7eabb8d07d7c7f867d0a22ec",
+      "negative_page_id": "5f3291dc1838c9937ac83342",
+      "decision": "no_answer_found",
+      "notes": "A glossary entry about transmission loading relief does not explain the specific incumbent-provider reliability/service-obligation mechanism."
+    },
+    {
+      "audit_index": 33,
+      "query_id": "b3c20161169391c650e768c5",
+      "negative_page_id": "5852909d347eb438db7ac3fd",
+      "decision": "no_answer_found",
+      "notes": "A multi-jelly-roll battery pack differs from the internal components of the individual spirally wound cell in the labeled figure."
+    },
+    {
+      "audit_index": 34,
+      "query_id": "c9f221d1380c5cbe6634f4fa",
+      "negative_page_id": "c260e31b06d9951240fc51c6",
+      "decision": "no_answer_found",
+      "notes": "An efficiency scorecard introduction contains no utility/association contact directory."
+    },
+    {
+      "audit_index": 35,
+      "query_id": "678698cb1bfe053a434ea741",
+      "negative_page_id": "72ea6f625dd6a8a0a765d542",
+      "decision": "no_answer_found",
+      "notes": "A power-plant retirement map does not identify the CSU Extension Facebook resource on the labeled trends slide."
+    },
+    {
+      "audit_index": 36,
+      "query_id": "68a998a5915ad1c8fa541dd2",
+      "negative_page_id": "a9f773868c2b9d26754ab27c",
+      "decision": "no_answer_found",
+      "notes": "Nuclear construction economics do not enumerate components that US suppliers struggle to provide domestically."
+    },
+    {
+      "audit_index": 37,
+      "query_id": "8d3b95974bc18807200bd3fe",
+      "negative_page_id": "7ca99439d0ef02b3a3caead4",
+      "decision": "no_answer_found",
+      "notes": "Forecast price-input comparisons are different from the natural-gas contract basis-differential definition."
+    },
+    {
+      "audit_index": 38,
+      "query_id": "588fc32e912e936d6031f7d0",
+      "negative_page_id": "e9a4c05245428d8094638479",
+      "decision": "no_answer_found",
+      "notes": "Historical Rhode Island utility litigation is unrelated to Hawaiian Electric actions after the July 2021 letter."
+    },
+    {
+      "audit_index": 39,
+      "query_id": "29aa77791a6dfe54d01bfb37",
+      "negative_page_id": "023c8be715ea2e15a40846fd",
+      "decision": "no_answer_found",
+      "notes": "An integer-code table has no database column named key; integer topics alone do not answer the schema question."
+    },
+    {
+      "audit_index": 40,
+      "query_id": "d724381c80e2ff482b501c06",
+      "negative_page_id": "e07f1a6cb07888e73f459b97",
+      "decision": "no_answer_found",
+      "notes": "The candidate explains a home-energy website login system, not why the labeled book-preview page is unavailable. The labeled positive is itself a viewing-limit artifact."
+    },
+    {
+      "audit_index": 41,
+      "query_id": "e6a71c0c43c13597c794e03c",
+      "negative_page_id": "820ca843e3c303697ca01ca4",
+      "decision": "no_answer_found",
+      "notes": "Commercial efficiency/refrigeration programs do not describe refrigeration modeling in the Residential Demand Module."
+    },
+    {
+      "audit_index": 42,
+      "query_id": "64c850f9204bfb06652b785e",
+      "negative_page_id": "0a867f4b196eb6aeee2f1b97",
+      "decision": "ambiguous",
+      "notes": "The candidate supplies relative warming-strength factors for gases but not the explicit conversion procedure and accounting context on the labeled page. Partial relevance needs adjudication."
+    },
+    {
+      "audit_index": 43,
+      "query_id": "6736c12713242478be62ab58",
+      "negative_page_id": "72b67effc37a12b6867c689e",
+      "decision": "no_answer_found",
+      "notes": "Climate impacts and waste reduction do not supply the specific five-point climate summary on the labeled page."
+    },
+    {
+      "audit_index": 44,
+      "query_id": "a47b01c3bb11676b0b26a003",
+      "negative_page_id": "ebaebfb7f8d1fc94b4563b6d",
+      "decision": "no_answer_found",
+      "notes": "The candidate is a table of bird names rather than an animal photograph to identify."
+    },
+    {
+      "audit_index": 45,
+      "query_id": "d6b9c76f88a8c8c789bc9b30",
+      "negative_page_id": "5d40946abfa2e2c6341b319e",
+      "decision": "no_answer_found",
+      "notes": "Residential end-use savings percentages do not compare Home Depot and Lowe's invested-capital returns."
+    },
+    {
+      "audit_index": 46,
+      "query_id": "cfcce1500a2fb52a98e03f86",
+      "negative_page_id": "726e1843cdeccf6e610cc2da",
+      "decision": "no_answer_found",
+      "notes": "Offshore-wind integration and an electricity futures scenario study do not report trading volumes of futures contracts."
+    },
+    {
+      "audit_index": 47,
+      "query_id": "dc43493ffe2c68f06da53629",
+      "negative_page_id": "6966ccac545ba634ecde3717",
+      "decision": "no_answer_found",
+      "notes": "Goldman Sachs securities disclosures do not state SGIP Developer relationships disclosed to Program Administrators."
+    },
+    {
+      "audit_index": 48,
+      "query_id": "d792cfb32e25294f0210cfb8",
+      "negative_page_id": "98998624d6a25fbbfb6ebad1",
+      "decision": "no_answer_found",
+      "notes": "Environmental-audit benefits do not describe Eppendorf DASware bioprocess software."
+    },
+    {
+      "audit_index": 49,
+      "query_id": "f29f3acc024dab692faf42f9",
+      "negative_page_id": "ab93ae4d3daa9deb8f004542",
+      "decision": "no_answer_found",
+      "notes": "HVAC sensor/actuator calibration does not give daylight dimming delay, fade-rate or illuminance settings."
+    }
+  ],
+  "evaluation_review": [
+    {
+      "audit_index": 0,
+      "query_id": "5a1fd7f31523007b4d353b87",
+      "positive_page_id": "69dc302a2cd3bb5f42cfbc05",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The labeled page contains the 75.8% flights label in a donut chart. OCR flattens chart labels; the 256-token boundary cuts through the numerical label."
+    },
+    {
+      "audit_index": 1,
+      "query_id": "52e25a4fba75c83cc5b2dd82",
+      "positive_page_id": "2bc92901ea74fea91e138fb9",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "Underground-plant seismic and containment vulnerabilities are explicitly discussed in prose."
+    },
+    {
+      "audit_index": 2,
+      "query_id": "f1088a17ab636156fd42aede",
+      "positive_page_id": "c44a1e9fd9519e31fe7d9b77",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "St. Clair is visible in the Greenmount table. Standard seed 42 retrieves a different highway table despite retaining the relevant county text."
+    },
+    {
+      "audit_index": 3,
+      "query_id": "108cfd0ad79548676011ddde",
+      "positive_page_id": "97983714c395398a9468def5",
+      "page_kind": "text",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The configuration-footprint callout answers the question; lower two-column prose becomes interleaved in OCR."
+    },
+    {
+      "audit_index": 4,
+      "query_id": "951cab91463acd78fa318616",
+      "positive_page_id": "e5ff84331f988b8b12057831",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The road-project table gives $3.3 million for intersection reconstruction at Main St in Spaulding; row/column structure is flattened."
+    },
+    {
+      "audit_index": 5,
+      "query_id": "6ea2eddc1e4fbe8d8c1272d2",
+      "positive_page_id": "3e60936fac38f44d4f553817",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The discharge paragraph explains an initial voltage drop, gradual decline, then rapid decline. It occurs late in the full page."
+    },
+    {
+      "audit_index": 6,
+      "query_id": "0243dfdcefbc41a46df320dc",
+      "positive_page_id": "d9b2e9a8b8414dd0ca40f3f0",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The US 150 highway table lists overlay, accessibility and bridge work; flattened columns retain the main terms."
+    },
+    {
+      "audit_index": 7,
+      "query_id": "ade8c54b74728eb80bab90a1",
+      "positive_page_id": "2e0702c093453c82e34b4f1b",
+      "page_kind": "text",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The Example 14.10 paragraph states 200 C and 34.5 bar, but that paragraph is beyond the 256-token input. All seed-42 methods miss the labeled page in top 10."
+    },
+    {
+      "audit_index": 8,
+      "query_id": "1b51da85e797663873e6ab43",
+      "positive_page_id": "11cc6dedd4c6bec3b04c7282",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The Pierce Lane row gives Madison County. The table is readable visually and flattened in OCR."
+    },
+    {
+      "audit_index": 9,
+      "query_id": "ca46ef062084d6b4d1f132e1",
+      "positive_page_id": "d072eae0f0d70dc95de8c07f",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The comments table advises making shared streets with cars a later step; OCR separates/interleaves the two columns."
+    },
+    {
+      "audit_index": 10,
+      "query_id": "ba07e92f131780e4aa5dbe12",
+      "positive_page_id": "d2bdd703ff43c2bcee65646b",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The PV reserve-estimation page is relevant. Standard seed 42 ranks it seventh; hard-negative seed 42 ranks it fifth. The final direct purpose statement is late on the page."
+    },
+    {
+      "audit_index": 11,
+      "query_id": "10fdac755ca7eea28bfbf3d8",
+      "positive_page_id": "194d5d81b243f0b60397038d",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The bullet list explicitly identifies eight evaporative roof coolers; the small floor-plan drawing is secondary."
+    },
+    {
+      "audit_index": 12,
+      "query_id": "7bb6fa765c5f13012711427b",
+      "positive_page_id": "107ee265e128419a33f24986",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The prose explicitly names the Chernobyl RBMK-1000 reactor, even though the figure area itself is not informative."
+    },
+    {
+      "audit_index": 13,
+      "query_id": "7feb85c17d8d0c8c928c214f",
+      "positive_page_id": "847c6e57f1b0f2db85263ee5",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The slide explains pressure safety and economic balancing incentives for the noncompliance charge."
+    },
+    {
+      "audit_index": 14,
+      "query_id": "b09d701907104f3d6da86db4",
+      "positive_page_id": "c4d019a2d21de967f8fcd0d9",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The Orlando case study describes road expansion and SunRail as responses to freight/congestion challenges."
+    },
+    {
+      "audit_index": 15,
+      "query_id": "6a1044b65519707038543035",
+      "positive_page_id": "99f496d9e775f0e3e5740f2d",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The Schedule E form lists printed materials, postage, media, internet and telephone expenses; numeric and label columns are flattened."
+    },
+    {
+      "audit_index": 16,
+      "query_id": "6c6863f3d0e2928538a1782b",
+      "positive_page_id": "a4737da9dac68c73fbd1e350",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "Residential parking strategies are explicit in prose, with supporting tables whose structure is flattened."
+    },
+    {
+      "audit_index": 17,
+      "query_id": "f23ca9a96db684b487ad5bde",
+      "positive_page_id": "c44a1e9fd9519e31fe7d9b77",
+      "page_kind": "table",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The Greenmount table visibly lists road improvements. Similar highway-table boilerplate dominates the retrieved distractor; most improvement names are retained in the input."
+    },
+    {
+      "audit_index": 18,
+      "query_id": "c07463baee5e224d2bc978ee",
+      "positive_page_id": "1c657ce12de3a5ff25df42d8",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "Microgrid controller projects are named late in the page; correct page retrieval does not prove that the retriever encoded every named example."
+    },
+    {
+      "audit_index": 19,
+      "query_id": "48431e258ed0d5a6f18cb9d8",
+      "positive_page_id": "2bc92901ea74fea91e138fb9",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The prose identifies stronger threat assumptions and more frequent force-on-force exercises since 9/11."
+    },
+    {
+      "audit_index": 20,
+      "query_id": "3ca22343ee18d81cf1e1ea3c",
+      "positive_page_id": "1c657ce12de3a5ff25df42d8",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The page discusses advances in HVDC controllers and frequency/voltage support; it is a relevant labeled page."
+    },
+    {
+      "audit_index": 21,
+      "query_id": "2398eb2a094c7f196a953732",
+      "positive_page_id": "55a0fc318c52ba1eabb16adb",
+      "page_kind": "figure",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The stacked generation chart is relevant, but OCR records labels and axes without preserving segment heights. Retrieval succeeds despite losing the answer relationship."
+    },
+    {
+      "audit_index": 22,
+      "query_id": "3fe463305a7883a9dd594dff",
+      "positive_page_id": "f8debed9e7cd82a00a82c5f7",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The projected overall 15% intensity improvement is stated in prose; multiple charts add layout complexity and flattened numeric text."
+    },
+    {
+      "audit_index": 23,
+      "query_id": "fb7d5115c4704351d4189e19",
+      "positive_page_id": "3c80f264e3fc377b199829ee",
+      "page_kind": "table",
+      "extraction_quality": "poor",
+      "relevance_valid": "yes",
+      "notes": "The original table is rotated. OCR is largely garbled and fails to retain readable gas headers; every seed-42 method misses the labeled page in top 10."
+    },
+    {
+      "audit_index": 24,
+      "query_id": "d223687ae014899caa814a3f",
+      "positive_page_id": "b700194f86a1f99abec93aaa",
+      "page_kind": "text",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The contact directory associates Twardy with a Polish institution. OCR lists names separately from addresses, weakening the visual association."
+    },
+    {
+      "audit_index": 25,
+      "query_id": "6e9c77e23a6a7c8147fea1f3",
+      "positive_page_id": "7b863420bb3c7c0404838b6b",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The equity page explicitly answers with accessible, affordable and multilingual charging access, but the direct answer occurs beyond 256 tokens; two-column OCR is interleaved."
+    },
+    {
+      "audit_index": 26,
+      "query_id": "d673da9157b7f431272318d7",
+      "positive_page_id": "2e839123cee67bcdf9c5e2f6",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The operational-store procedure is explicit in the page, including the relevant script name; these are document contents, not instructions executed during review."
+    },
+    {
+      "audit_index": 27,
+      "query_id": "31bd4d5309e7be6a5f8303a3",
+      "positive_page_id": "65bfa21af1b446c66073da10",
+      "page_kind": "text",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The page states the constant-pressure heat/enthalpy integral. Formula structure and subscripts are degraded in OCR."
+    },
+    {
+      "audit_index": 28,
+      "query_id": "e120a5f857da15e041615892",
+      "positive_page_id": "694dbdfc324b99c6bc2e5152",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The asset-allocation chart/table relates aggressive growth to volatility tolerance. OCR flattens investment-category associations."
+    },
+    {
+      "audit_index": 29,
+      "query_id": "43d32586682eaddaf1485567",
+      "positive_page_id": "6c2186ac132dbc493d004400",
+      "page_kind": "text",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The Authority response is present in the right column, while OCR interleaves parts of the two-column prose."
+    },
+    {
+      "audit_index": 30,
+      "query_id": "0e76ef32d2658ce053e5c5f7",
+      "positive_page_id": "42f0cac4ef969d116f5842a0",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The yes/no biomass roadmap is relevant; OCR flattens the branches and their sequence."
+    },
+    {
+      "audit_index": 31,
+      "query_id": "6c30a480b792f62a061c1dfd",
+      "positive_page_id": "0307282beb50280bc50f7091",
+      "page_kind": "figure",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The regional chart and accompanying bullet give the overall 0.6% annual growth rate; that bullet survives OCR despite flattened bar values."
+    },
+    {
+      "audit_index": 32,
+      "query_id": "8440e7571369212d67d34b0f",
+      "positive_page_id": "6d9fa30d5ef871368e8438b2",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The heat-exchanger rating, hydraulic loss and cost criteria are explicit late in the page, beyond the input prefix; page retrieval still succeeds."
+    },
+    {
+      "audit_index": 33,
+      "query_id": "8e2534c4505e3cb4517eab58",
+      "positive_page_id": "69dc302a2cd3bb5f42cfbc05",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The air-travel table and prose give the 2022 versus 2021 change, but those details are outside the 256-token prefix. The relevant page is still retrieved."
+    },
+    {
+      "audit_index": 34,
+      "query_id": "ba760b7226eb331b962901b7",
+      "positive_page_id": "b58f5bd1f7119b404fb08926",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The Land Subsidence section explains depletion-related consolidation and subsidence in readable prose."
+    },
+    {
+      "audit_index": 35,
+      "query_id": "67a5cd43b42e98e54028156f",
+      "positive_page_id": "61d660f13d7b63c282009169",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The integrated framework section explains risk identification, evaluation and control in readable prose."
+    },
+    {
+      "audit_index": 36,
+      "query_id": "fed335ce6254f92e8676826d",
+      "positive_page_id": "1333c2b7897144d8f2e9aa0b",
+      "page_kind": "mixed",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The table lists San Diego regional plans; OCR retains names but flattens plan/agency associations."
+    },
+    {
+      "audit_index": 37,
+      "query_id": "7593c841be7fe1c8afc05133",
+      "positive_page_id": "6cc0308fe43cdd14fcf21a8e",
+      "page_kind": "figure",
+      "extraction_quality": "layout_loss",
+      "relevance_valid": "yes",
+      "notes": "The hydrocarbon-gas-liquid chart shows a 2025 net change of 0.06 million barrels/day. OCR flattens plotted values, years and legends."
+    },
+    {
+      "audit_index": 38,
+      "query_id": "d844461a51be27b976298a90",
+      "positive_page_id": "7658be52dab82a3b5412d83b",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The prose discusses Fukushima, international events, costs and government support as influences on US nuclear opinion."
+    },
+    {
+      "audit_index": 39,
+      "query_id": "152570355517787a853f79ba",
+      "positive_page_id": "d4485436bb84832d33286c80",
+      "page_kind": "text",
+      "extraction_quality": "good",
+      "relevance_valid": "yes",
+      "notes": "The early-notification section explicitly lists geodatabase, interagency and developer-coordination recommendations."
+    }
+  ],
+  "frozen_results_modified": false
+}

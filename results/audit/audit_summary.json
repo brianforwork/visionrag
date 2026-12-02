@@ -1,0 +1,160 @@
+{
+  "review_status": "single_review_complete",
+  "independent_adjudication": false,
+  "negative_queries_reviewed": 50,
+  "evaluation_queries_reviewed": 40,
+  "unique_evaluation_pages_reviewed": 36,
+  "negative_decisions": {
+    "no_answer_found": 42,
+    "ambiguous": 7,
+    "likely_false_negative": 1
+  },
+  "extraction_quality": {
+    "layout_loss": 23,
+    "good": 16,
+    "poor": 1
+  },
+  "page_kinds_query_weighted": {
+    "mixed": 8,
+    "text": 21,
+    "table": 8,
+    "figure": 3
+  },
+  "truncation": {
+    "train": {
+      "pages": 3426,
+      "over_256_tokens": 2797,
+      "fraction": 0.8164039696438996
+    },
+    "validation": {
+      "pages": 428,
+      "over_256_tokens": 346,
+      "fraction": 0.8084112149532711
+    },
+    "test": {
+      "pages": 971,
+      "over_256_tokens": 733,
+      "fraction": 0.7548918640576725
+    }
+  },
+  "audited_40_query_slice_metrics": {
+    "pretrained": {
+      "figure": {
+        "queries": 3,
+        "recall_at_5_mean": 1.0,
+        "mrr_at_10_mean": 1.0
+      },
+      "mixed": {
+        "queries": 8,
+        "recall_at_5_mean": 0.875,
+        "mrr_at_10_mean": 0.7291666666666666
+      },
+      "table": {
+        "queries": 8,
+        "recall_at_5_mean": 0.5,
+        "mrr_at_10_mean": 0.4253472222222222
+      },
+      "text": {
+        "queries": 21,
+        "recall_at_5_mean": 0.8095238095238095,
+        "mrr_at_10_mean": 0.7103174603174602
+      }
+    },
+    "standard": {
+      "figure": {
+        "queries": 3,
+        "recall_at_5_mean": 1.0,
+        "mrr_at_10_mean": 1.0
+      },
+      "mixed": {
+        "queries": 8,
+        "recall_at_5_mean": 0.875,
+        "mrr_at_10_mean": 0.7430555555555556
+      },
+      "table": {
+        "queries": 8,
+        "recall_at_5_mean": 0.5833333333333334,
+        "mrr_at_10_mean": 0.46145833333333336
+      },
+      "text": {
+        "queries": 21,
+        "recall_at_5_mean": 0.9047619047619048,
+        "mrr_at_10_mean": 0.8090136054421768
+      }
+    },
+    "hard": {
+      "figure": {
+        "queries": 3,
+        "recall_at_5_mean": 1.0,
+        "mrr_at_10_mean": 1.0
+      },
+      "mixed": {
+        "queries": 8,
+        "recall_at_5_mean": 0.875,
+        "mrr_at_10_mean": 0.7708333333333334
+      },
+      "table": {
+        "queries": 8,
+        "recall_at_5_mean": 0.625,
+        "mrr_at_10_mean": 0.6440972222222222
+      },
+      "text": {
+        "queries": 21,
+        "recall_at_5_mean": 0.8571428571428571,
+        "mrr_at_10_mean": 0.7849395313681029
+      }
+    },
+    "random": {
+      "figure": {
+        "queries": 3,
+        "recall_at_5_mean": 1.0,
+        "mrr_at_10_mean": 1.0
+      },
+      "mixed": {
+        "queries": 8,
+        "recall_at_5_mean": 0.875,
+        "mrr_at_10_mean": 0.75
+      },
+      "table": {
+        "queries": 8,
+        "recall_at_5_mean": 0.5833333333333334,
+        "mrr_at_10_mean": 0.4851190476190476
+      },
+      "text": {
+        "queries": 21,
+        "recall_at_5_mean": 0.9047619047619048,
+        "mrr_at_10_mean": 0.8376984126984126
+      }
+    }
+  },
+  "slice_limit": "Descriptive results for the sampled 40 queries only, with small and repeated-page groups; not full-test or causal evidence.",
+  "ocr_sensitivity": {
+    "post_hoc": true,
+    "excluded_queries": [
+      "fb7d5115c4704351d4189e19"
+    ],
+    "remaining_queries": 99,
+    "metrics": {
+      "pretrained": {
+        "recall_at_5": 0.7676767676767676,
+        "mrr_at_10": 0.6648428731762065
+      },
+      "standard": {
+        "recall_at_5": 0.8181818181818182,
+        "mrr_at_10": 0.7132569077013521
+      },
+      "hard": {
+        "recall_at_5": 0.797979797979798,
+        "mrr_at_10": 0.7229570840681951
+      },
+      "random": {
+        "recall_at_5": 0.8148148148148149,
+        "mrr_at_10": 0.7247648442092887
+      }
+    },
+    "rule": "Exclude test queries whose labeled page was marked severe OCR corruption in the reviewed sample.",
+    "primary_results_unchanged": true
+  },
+  "interpretation": "Audit findings are plausible limitations, not proof of why hard negatives changed performance.",
+  "source_annotations_sha256": "da40fa44d4e754362ef45f3482fe9a5fd7f61b3d19b75bc87c0454818d10007c"
+}

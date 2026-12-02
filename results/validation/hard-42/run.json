@@ -1,0 +1,44 @@
+{
+  "config": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_seq_length": 256,
+    "batch_size": 8,
+    "steps": 250,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 25,
+    "temperature": 0.05,
+    "checkpoint_every": 50,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "encode_batch_size": 64,
+    "bootstrap_samples": 5000,
+    "torch_threads": 4
+  },
+  "variant": "hard",
+  "seed": 42,
+  "sampler": "shuffled_epochs_drop_last",
+  "data_sha256": "d63a1251ff4cbf33f0a2694430d3cf9041b4ff376a67ec8900e2dd17305f6a01",
+  "negatives_sha256": "8d31b83bf8eed4f34c4e08bbc735f62b5685133077478b4d1e0042d20faccec8",
+  "purpose": "research",
+  "status": "complete",
+  "completed_steps": 250,
+  "seconds": 34.795642303768545,
+  "seconds_per_step": 0.1391825692150742,
+  "query_positive_exposures": 2000,
+  "batch_sequence_sha256": "b9b13babb8a8358ee29fabbe7af591f8aac20db9b27b6d90a52d7e232a654bec",
+  "device": "cuda:0",
+  "final_loss": 0.37416499853134155,
+  "provenance": {
+    "utc": "2026-12-02T21:22:22.831224+00:00",
+    "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+    "platform": "Linux-4.18.0-477.27.1.el8_8.x86_64-x86_64-with-glibc2.28",
+    "commit": null,
+    "source_sha256": "0037a822e9d8c98a8f7184812222d5a87bc0a4736ed2837231c489e7057bc020",
+    "slurm_job_id": "653964"
+  }
+}
